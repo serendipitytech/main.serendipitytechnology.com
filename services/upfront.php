@@ -30,7 +30,7 @@ $check = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="cu
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Upfront: Quotes Made to Measure | Serendipity Technology</title>
-  <meta name="description" content="Upfront is quoting, approvals, invoices and online payments for solo and small service businesses. Your brand on every page, money straight to your own Stripe account. Starting at $20/month.">
+  <meta name="description" content="Upfront is quoting, approvals, invoices and online payments for solo and small service businesses. Your brand on every page, money straight to your own Stripe account. Starting at $40/month.">
   <link rel="icon" href="/img/logos/serendipity_icon_150.png">
   <link rel="canonical" href="https://serendipitytechnology.com/services/upfront">
 <?php if ($is_preview): ?>
@@ -38,7 +38,7 @@ $check = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="cu
 <?php endif; ?>
 
   <meta property="og:title" content="Upfront: Quotes made to measure">
-  <meta property="og:description" content="Send a custom estimate, get it approved, get paid. All on one page with your brand on it. Starting at $20/month.">
+  <meta property="og:description" content="Send a custom estimate, get it approved, get paid. All on one page with your brand on it. Starting at $40/month.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://serendipitytechnology.com/services/upfront">
   <meta property="og:image" content="https://serendipitytechnology.com<?= up_img('upfront-og-1200x630.jpg') ?>">
@@ -60,9 +60,9 @@ $check = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="cu
     "provider": { "@type": "Organization", "name": "Serendipity Technology", "url": "https://serendipitytechnology.com" },
     "offers": {
       "@type": "Offer",
-      "price": "20",
+      "price": "40",
       "priceCurrency": "USD",
-      "description": "Starting at $20 per month. Optional $150 one-time custom setup.",
+      "description": "Starting at $40 per month. Optional $150 one-time custom setup.",
       "url": "https://serendipitytechnology.com/services/upfront"
     }
   }
@@ -245,7 +245,7 @@ include __DIR__ . '/../partials/site-header.php';
         <div class="up-hero-cta">
           <a href="<?= htmlspecialchars($book_url) ?>" class="svc-btn svc-btn-primary svc-btn-lg">Book a 15-minute demo</a>
           <a href="<?= htmlspecialchars($demo_url) ?>" class="svc-btn svc-btn-secondary svc-btn-lg" rel="noopener">Try the live demo</a>
-          <span class="up-price-note">Starting at <strong>$20/month</strong></span>
+          <span class="up-price-note">Starting at <strong>$40/month</strong></span>
         </div>
       </div>
       <img class="up-shot up-shot-hero" src="<?= up_img('hero-customer-estimate.jpg') ?>" width="780" height="1840" alt="A customer-facing estimate on a phone, with the shop's logo, itemized shutters and shades, totals and the deposit to start">
@@ -321,7 +321,7 @@ include __DIR__ . '/../partials/site-header.php';
   <section class="svc-section" style="padding-top:64px;">
     <div class="svc-container up-proof">
       <p class="svc-eyebrow">Proof</p>
-      <blockquote>A custom shutter shop was paying $110 a month for QuickBooks and Clover. They are replacing both with Upfront, a platform that starts at $20, so their customers see the shop's brand front and center on every quote.</blockquote>
+      <blockquote>A custom shutter shop was paying $110 a month for QuickBooks and Clover. They are replacing both with Upfront, a platform that starts at $40, so their customers see the shop's brand front and center on every quote.</blockquote>
     </div>
   </section>
 
@@ -337,7 +337,7 @@ include __DIR__ . '/../partials/site-header.php';
           <p class="svc-pricing-name">Upfront</p>
           <p class="svc-pricing-tagline">Starting at</p>
           <div class="svc-pricing-amount">
-            <span class="svc-pricing-currency">$</span><span class="svc-pricing-number">20</span><span class="svc-pricing-period">/month</span>
+            <span class="svc-pricing-currency">$</span><span class="svc-pricing-number">40</span><span class="svc-pricing-period">/month</span>
           </div>
           <ul class="svc-pricing-features" style="margin-top:20px;">
             <li><?= $check ?>Custom estimates</li>
