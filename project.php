@@ -63,7 +63,13 @@ $nextProject = $allProjects[$nextIndex];
     <title><?= htmlspecialchars($seoTitle) ?> | Serendipity Technology</title>
     <?php if (!$notFound): ?>
     <?php if ($noindex): ?><meta name="robots" content="noindex,follow" /><?php endif; ?>
-    <meta name="description" content="<?= htmlspecialchars($meta['summary'] ?? 'Custom software project by Serendipity Technology') ?> | Volusia County workflow automation specialists." />
+    <?php
+    $__desc = ($meta['summary'] ?? 'Custom software project by Serendipity Technology');
+    if (!empty($meta['case_study_of'])) { // case studies: keep the meta description snippet-length (<=155)
+        $__desc = mb_strlen($__desc) > 155 ? rtrim(mb_substr($__desc, 0, 152)) . '...' : $__desc;
+    } else { $__desc .= ' | Volusia County workflow automation specialists.'; }
+    ?>
+    <meta name="description" content="<?= htmlspecialchars($__desc) ?>" />
     <meta name="geo.region" content="US-FL" />
     <meta name="geo.placename" content="Volusia County" />
     <link rel="canonical" href="https://serendipitytechnology.com/project.php?slug=<?= htmlspecialchars($slug) ?>" />
