@@ -274,7 +274,11 @@ $faq_items = [
   ],
   [
     'q' => 'Do you build e-commerce or booking systems?',
-    'a' => 'The managed packages cover informational and lead-generation websites. For e-commerce, online booking, or other interactive features, contact us, we handle custom builds outside the standard tier structure.',
+    'a' => 'The managed packages cover informational and lead-generation websites. For e-commerce, online booking, or other interactive features, contact us, we handle custom builds outside the standard tier structure. See <a href="/custom-software-development">custom software development</a> for how those engagements run.',
+  ],
+  [
+    'q' => 'Can I see ready-made designs before I choose?',
+    'a' => 'Yes. Our <a href="/templates">site templates</a> show the starting points we launch from, and every site is customized with your content and brand. If your needs outgrow a template, <a href="/custom-software-development">custom software development</a> is the next step.',
   ],
 ];
 include __DIR__ . '/partials/service-faq.php';
@@ -466,7 +470,7 @@ document.getElementById('businessContactForm').addEventListener('submit', async 
     var result = await response.json();
 
     if (result.success) {
-      if (typeof gtag === 'function') { gtag('event', 'generate_lead', { form_location: 'service_business_sites' }); }
+      if (window.siteTrackLead) { siteTrackLead({ form_location: 'service_business_sites', lead_type: 'general_inquiry' }); } else if (typeof gtag === 'function') { gtag('event', 'generate_lead', { form_location: 'service_business_sites' }); }
       msg.style.display = 'block';
       msg.style.background = '#f0fdf4';
       msg.style.border = '1px solid #bbf7d0';

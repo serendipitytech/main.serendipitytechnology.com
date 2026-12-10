@@ -84,6 +84,8 @@ $footer_simple = $footer_simple ?? false;
   }
   .site-footer-col li { margin-bottom: 8px; }
   .site-footer-col a {
+    display: inline-block;
+    padding: 3px 0;
     color: #4b5563;
     font-size: 14px;
     text-decoration: none;
@@ -149,10 +151,15 @@ $footer_simple = $footer_simple ?? false;
     </div>
 
     <div class="site-footer-col">
-      <h4>Work</h4>
+      <h4>Work with us</h4>
       <ul>
-        <li><a href="/projects.php">Custom Projects</a></li>
+        <li><a href="/fractional-cto" data-cta="footer">Fractional CTO</a></li>
+        <li><a href="/custom-software-development" data-cta="footer">Custom Software</a></li>
+        <li><a href="/ai-built-app-review" data-cta="footer">AI-Built App Review</a></li>
+        <li><a href="/insights/">Insights</a></li>
+        <li><a href="/how-we-work">How We Work</a></li>
         <li><a href="/#projects">Recent Projects</a></li>
+        <li><a href="/book" data-cta="footer">Book a call</a></li>
       </ul>
     </div>
 
@@ -160,9 +167,9 @@ $footer_simple = $footer_simple ?? false;
       <h4>Company</h4>
       <ul>
         <li><a href="/media">Media Kit</a></li>
-        <li><a href="/engagement-terms.php">Engagement Terms</a></li>
-        <li><a href="/privacy-policy.php">Privacy Policy</a></li>
-        <li><a href="/terms.php">Terms of Service</a></li>
+        <li><a href="/engagement-terms">Engagement Terms</a></li>
+        <li><a href="/privacy-policy">Privacy Policy</a></li>
+        <li><a href="/terms">Terms of Service</a></li>
       </ul>
     </div>
 
@@ -180,9 +187,9 @@ $footer_simple = $footer_simple ?? false;
   <div class="site-footer-bottom">
     <div>&copy; <?= date('Y') ?> Serendipity Technology &middot; Troy Shimkus &middot; Volusia County, FL</div>
     <div>
-      <a href="/privacy-policy.php">Privacy Policy</a>
+      <a href="/privacy-policy">Privacy Policy</a>
       &middot;
-      <a href="/terms.php">Terms of Service</a>
+      <a href="/terms">Terms of Service</a>
       &middot;
       <a href="/sitemap.xml">Sitemap</a>
       &middot;
@@ -197,7 +204,8 @@ $footer_simple = $footer_simple ?? false;
   // 'contact' lead event so phone calls from ads are measurable too.
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href^="tel:"]');
-    if (a && typeof gtag === 'function') {
+    // Pages with st-conversions.js (everything except the Upfront funnel) report click_phone instead.
+    if (a && !window.stTrack && typeof gtag === 'function') {
       gtag('event', 'contact', { method: 'phone', form_location: 'tel_link' });
     }
   });

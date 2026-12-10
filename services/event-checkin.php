@@ -430,7 +430,7 @@ document.getElementById('eventContactForm').addEventListener('submit', async fun
     var result = await response.json();
 
     if (result.success) {
-      if (typeof gtag === 'function') { gtag('event', 'generate_lead', { form_location: 'service_event_checkin' }); }
+      if (window.siteTrackLead) { siteTrackLead({ form_location: 'service_event_checkin', lead_type: 'general_inquiry' }); } else if (typeof gtag === 'function') { gtag('event', 'generate_lead', { form_location: 'service_event_checkin' }); }
       msg.style.display = 'block';
       msg.style.background = '#f0fdf4';
       msg.style.border = '1px solid #bbf7d0';

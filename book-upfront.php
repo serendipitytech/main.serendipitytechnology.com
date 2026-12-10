@@ -13,6 +13,7 @@ require_once __DIR__ . '/partials/upfront-helpers.php';
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Book a 15-minute Upfront demo | Serendipity Technology</title>
   <meta name="description" content="Pick a time for a 15-minute Upfront demo. We build a sample quote with your brand on the call.">
+  <meta name="robots" content="noindex,follow">
   <link rel="canonical" href="https://serendipitytechnology.com/book/upfront-demo">
   <link rel="icon" href="/img/logos/serendipity_icon_150.png">
   <meta property="og:title" content="Book a 15-minute Upfront demo">

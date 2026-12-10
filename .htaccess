@@ -14,6 +14,22 @@ RewriteRule ^main/?$ https://serendipitytechnology.com/ [R=301,L]
 RewriteRule ^main/index\.(html|php)$ https://serendipitytechnology.com/ [R=301,L]
 RewriteRule ^main/(.+)$ https://serendipitytechnology.com/$1 [R=301,L]
 
+# /index.php duplicates /. 301 external requests only (THE_REQUEST is the original request line, so the
+# internal DirectoryIndex hit for "/" is not affected). Query string carries over (UTMs survive).
+RewriteCond %{THE_REQUEST} \s/index\.php[\s?]
+RewriteRule ^index\.php$ https://serendipitytechnology.com/ [R=301,L]
+
+# SEO pillar pages (2026-12): clean URLs -> pillar.php?slug=<slug> (copy in content/pillars/)
+RewriteRule ^(fractional-cto|custom-software-development|ai-built-app-review)/?$ /pillar.php?slug=$1 [L]
+# Insights hub + articles (copy in content/insights/). /insights/ keeps its trailing slash in canonicals.
+RewriteRule ^insights/?$ /insights.php [L]
+RewriteRule ^insights/([a-z0-9-]+)/?$ /insights.php?slug=$1 [L]
+
+# Clean URL: /engagement-terms -> engagement-terms.php (its canonical was pointing at a 404). .php form 301s to clean.
+RewriteCond %{THE_REQUEST} \s/engagement-terms\.php[\s?]
+RewriteRule ^engagement-terms\.php$ https://serendipitytechnology.com/engagement-terms [R=301,L]
+RewriteRule ^engagement-terms/?$ /engagement-terms.php [L]
+
 # Clean URLs for /services/*
 #
 # Tricky case: /services/candidates exists as BOTH a .php file AND a directory
@@ -87,7 +103,7 @@ RewriteRule ^watch/([A-Za-z0-9]{1,32})/(stream|download)/?$ /watch.php?slug=$1&a
 Options -Indexes
 
 # Protect sensitive files
-<FilesMatch "\.(env|json|md|log)$">
+<FilesMatch "\.(env|json|md|log|sh)$">
     Order allow,deny
     Deny from all
 </FilesMatch>

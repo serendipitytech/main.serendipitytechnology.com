@@ -1494,7 +1494,7 @@ async function submitOrder() {
         document.getElementById('confirmationContent').style.display = 'block';
         document.getElementById('dnsDomain').textContent  = formState.domainName;
         document.getElementById('confirmEmail').textContent = formState.contactEmail;
-        if (typeof gtag === 'function') { gtag('event', 'generate_lead', { form_location: 'get_started_onboarding' }); }
+        if (window.siteTrackLead) { siteTrackLead({ form_location: 'get_started_onboarding', lead_type: 'project_inquiry' }); } else if (typeof gtag === 'function') { gtag('event', 'generate_lead', { form_location: 'get_started_onboarding' }); }
 
     } catch (error) {
         document.getElementById('loadingContent').style.display = 'none';

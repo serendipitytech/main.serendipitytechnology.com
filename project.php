@@ -13,7 +13,7 @@ $slug = $_GET['slug'] ?? '';
 $slug = preg_replace('/[^a-z0-9\-]/', '', strtolower($slug));
 
 if (empty($slug)) {
-    header('Location: index.php');
+    header('Location: /');
     exit;
 }
 
@@ -98,6 +98,16 @@ $nextProject = $allProjects[$nextIndex];
     <meta name="twitter:description" content="<?= htmlspecialchars($meta['summary'] ?? 'Custom software project') ?>" />
     <meta name="twitter:image" content="https://serendipitytechnology.com/img/logos/serendipity_icon_500.png" />
 
+    <?php if (!$noindex && !empty($meta['case_study_of'])): ?>
+    <script type="application/ld+json">
+    <?= json_encode(['@context' => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => [
+        ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://serendipitytechnology.com/'],
+        ['@type' => 'ListItem', 'position' => 2, 'name' => 'Custom Software Development', 'item' => 'https://serendipitytechnology.com/custom-software-development'],
+        ['@type' => 'ListItem', 'position' => 3, 'name' => 'Case study: ' . $meta['title']],
+    ]], JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?>
+    </script>
+    <?php endif; ?>
+
     <!-- Schema.org LocalBusiness -->
     <script type="application/ld+json">
     {
@@ -148,7 +158,7 @@ include __DIR__ . '/partials/site-header.php';
     <div class="not-found">
         <h1>Project Not Found</h1>
         <p>Sorry, we couldn't find the project you're looking for.</p>
-        <a href="index.php" class="btn" style="display: inline-block; background: var(--color-primary-deep, #1A7FAA); color: white; padding: 0.75rem 1.5rem; border-radius: 8px; text-decoration: none;">
+        <a href="/" class="btn" style="display: inline-block; background: var(--color-primary-deep, #1A7FAA); color: white; padding: 0.75rem 1.5rem; border-radius: 8px; text-decoration: none;">
             Back to Home
         </a>
     </div>
@@ -157,7 +167,10 @@ include __DIR__ . '/partials/site-header.php';
     <!-- Hero Section -->
     <section class="project-hero" data-aos="fade-up">
         <div class="project-hero-inner">
-            <a href="index.php#projectsGrid" class="back-link">
+            <?php if (!empty($meta['case_study_of'])): ?>
+            <nav aria-label="Breadcrumb" style="font-size:14px;margin-bottom:10px"><a href="/">Home</a> / <a href="/custom-software-development">Custom Software Development</a> / <span aria-current="page">Case study</span></nav>
+            <?php endif; ?>
+            <a href="/#projectsGrid" class="back-link">
                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <line x1="19" y1="12" x2="5" y2="12"></line>
                     <polyline points="12 19 5 12 12 5"></polyline>

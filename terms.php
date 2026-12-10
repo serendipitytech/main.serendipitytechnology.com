@@ -63,7 +63,7 @@ include __DIR__ . '/partials/site-header.php';
 <section class="legal-section">
   <div class="svc-container">
 
-    <p>These Terms of Service ("Terms") govern your use of the Serendipity Technology website and our SMS/text messaging program. Serendipity Technology is operated by Serendipity Holdings, LLC in Volusia County, Florida. By using our site or opting in to our text messages, you agree to these Terms. (For client engagement rates and payment terms, see our <a href="/engagement-terms.php">Engagement Terms</a>.)</p>
+    <p>These Terms of Service ("Terms") govern your use of the Serendipity Technology website and our SMS/text messaging program. Serendipity Technology is operated by Serendipity Holdings, LLC in Volusia County, Florida. By using our site or opting in to our text messages, you agree to these Terms. (For client engagement rates and payment terms, see our <a href="/engagement-terms">Engagement Terms</a>.)</p>
 
     <h2>Use of the website</h2>
     <p>You may use this website for lawful purposes only. You agree not to misuse the site, interfere with its operation, or attempt to access it in an unauthorized way.</p>

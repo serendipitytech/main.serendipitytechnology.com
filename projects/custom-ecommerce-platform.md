@@ -5,8 +5,9 @@ icon: view-grid.svg
 featured: true
 order: 3
 seo_title: "Case Study: Multi-Store Commerce Platform"
-related_url: /get-started
-related_label: Need something custom built? Start a project
+related_url: /custom-software-development
+related_label: See how we build custom software for small businesses and nonprofits
+case_study_of: custom-software-development
 summary: >
   One platform that runs many branded storefronts at once, each with its own
   look, catalog, and payments, sharing the same infrastructure and reporting

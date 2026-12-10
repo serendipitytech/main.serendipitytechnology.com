@@ -291,7 +291,7 @@ $faq_items = [
   ],
   [
     'q' => 'Does this replace WildApricot or other membership platforms?',
-    'a' => 'For many organizations, yes. If you are on WildApricot\'s $55–$90/month plans and paying per-member overages, this is likely cheaper with comparable core features. We do not have an events marketplace or public-facing website builder, but if you have a separate site (or one of our Business Site packages), this handles the member management side cleanly.',
+    'a' => 'For many organizations, yes. If you are on WildApricot\'s $55–$90/month plans and paying per-member overages, this is likely cheaper with comparable core features. We do not have an events marketplace or public-facing website builder, but if you have a separate site (or one of our Business Site packages), this handles the member management side cleanly. Running a nonprofit and weighing the wider technology picture? See <a href="/insights/fractional-cto-for-nonprofits">what a fractional CTO does for a nonprofit</a>.',
   ],
   [
     'q' => 'Can we use our own branding in the member portal?',
@@ -487,7 +487,7 @@ document.getElementById('membershipContactForm').addEventListener('submit', asyn
     var result = await response.json();
 
     if (result.success) {
-      if (typeof gtag === 'function') { gtag('event', 'generate_lead', { form_location: 'service_membership' }); }
+      if (window.siteTrackLead) { siteTrackLead({ form_location: 'service_membership', lead_type: 'general_inquiry' }); } else if (typeof gtag === 'function') { gtag('event', 'generate_lead', { form_location: 'service_membership' }); }
       msg.style.display = 'block';
       msg.style.background = '#f0fdf4';
       msg.style.border = '1px solid #bbf7d0';

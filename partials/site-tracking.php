@@ -5,25 +5,21 @@
  * Included ONCE, from partials/site-header.php (never copy this per page; per-page copies
  * are exactly why GA4 was missing on /services/* and /book/upfront-demo).
  *
- * Active only on /services/* and /book-upfront.php (/book/upfront-demo). GA4 + the cookie
- * consent component come from partials/site-analytics.php (also included in the <head> of every
- * other public page); this file adds the Meta Pixel and the Upfront funnel events on top.
+ * UPFRONT AD FUNNEL ONLY: active on /services/upfront and /book-upfront.php (/book/upfront-demo).
+ * GA4 + the cookie consent component come from partials/site-analytics.php; this file adds the
+ * funnel's own Meta Pixel and the Upfront funnel events on top. Every OTHER public page gets its
+ * Pixel + event layer from partials/site-analytics.php (2026-12 organic SEO wave); this block is
+ * intentionally unchanged for the Upfront pages.
  */
 if (defined('SITE_TRACKING_LOADED')) { return; }
 $__st_script = $_SERVER['SCRIPT_NAME'] ?? '';
-if (!preg_match('#^/(services/|book-upfront\.php$)#', $__st_script)) { return; }
+if (!preg_match('#^/(services/upfront\.php|book-upfront\.php)$#', $__st_script)) { return; }
 define('SITE_TRACKING_LOADED', true);
 
-// ---- CONFIG -------------------------------------------------------------
-// Meta Pixel ID: one-line drop-in. Replace PIXEL_ID_PENDING with the numeric ID from
-// Events Manager. While it is not purely numeric the Pixel is NOT loaded (nothing breaks).
-const META_PIXEL_ID = '1678137287072257';
-// -------------------------------------------------------------------------
-
-$__st_pixel_on = (bool) preg_match('/^\d{8,20}$/', META_PIXEL_ID);
 $__st_path     = strtok($_SERVER['REQUEST_URI'] ?? '', '?');
 ?>
-<?php include __DIR__ . '/site-analytics.php'; // consent component + GA4 (shared, loads once) ?>
+<?php include __DIR__ . '/site-analytics.php'; // consent component + GA4 + META_PIXEL_ID (shared, loads once) ?>
+<?php $__st_pixel_on = (bool) preg_match('/^\d{8,20}$/', META_PIXEL_ID); ?>
 <?php if ($__st_pixel_on): ?>
 <!-- Meta Pixel: loads only if the visitor has not opted out and is not sending Global Privacy Control (fails closed if st-consent.js is missing) -->
 <script>

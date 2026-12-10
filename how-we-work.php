@@ -28,6 +28,13 @@
   <meta name="twitter:description" content="One architect. AI-directed execution. Agency-scale results for small organizations in Central Florida.">
   <meta name="twitter:image" content="https://serendipitytechnology.com/img/logos/serendipity_og_1200x630.png">
 
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+   {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://serendipitytechnology.com/"},{"@type":"ListItem","position":2,"name":"How We Work"}]},
+   {"@type":"WebPage","@id":"https://serendipitytechnology.com/how-we-work#webpage","url":"https://serendipitytechnology.com/how-we-work","name":"How We Work | AI-Directed Engineering","isPartOf":{"@id":"https://serendipitytechnology.com/#site"},"about":{"@id":"https://serendipitytechnology.com/#org"},"author":{"@type":"Person","@id":"https://serendipitytechnology.com/#troy","name":"Troy Shimkus","jobTitle":"Founder and Fractional CTO","url":"https://serendipitytechnology.com/how-we-work","image":"https://serendipitytechnology.com/img/upfront/troy-headshot-about-square.jpg","sameAs":["https://www.linkedin.com/in/troyshimkus/"]}}
+  ]}
+  </script>
+
   <!-- Fonts & Tailwind -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
@@ -403,7 +410,7 @@ include __DIR__ . '/partials/site-header.php';
     architect, directing AI as a disciplined engineering practice.
   </p>
   <div class="hero-actions">
-    <a href="mailto:troy@serendipitytech.net" class="btn-primary">Talk to Troy</a>
+    <a href="/book" class="btn-primary" data-cta="hero">Talk to Troy</a>
     <a href="#proof" class="btn-ghost">See the proof</a>
   </div>
 </section>
@@ -790,6 +797,45 @@ include __DIR__ . '/partials/site-header.php';
 </section>
 
 <!-- ═══════════════════════════════════════════════
+     WHERE THIS APPLIES (links to the three pillar pages) + ABOUT TROY
+═══════════════════════════════════════════════ -->
+<section class="section section-alt" id="ways-to-work">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <h2>Three ways to put this to work</h2>
+      <p>The same practice, applied to the three problems small organizations bring us most.</p>
+    </div>
+    <div class="benefit-grid">
+      <div class="benefit-card">
+        <h3><a href="/fractional-cto" data-cta="hww-pillar">Fractional CTO</a></h3>
+        <p>Part-time technology leadership: architecture and security review, vendor and hiring calls, and AI adoption that makes sense. <a href="/fractional-cto" data-cta="hww-pillar">See how it works</a>.</p>
+      </div>
+      <div class="benefit-card">
+        <h3><a href="/custom-software-development" data-cta="hww-pillar">Custom software</a></h3>
+        <p>Web apps, portals and workflow tools, built fast under senior review, with the code and data owned by you. <a href="/custom-software-development" data-cta="hww-pillar">See how we build</a>.</p>
+      </div>
+      <div class="benefit-card">
+        <h3><a href="/ai-built-app-review" data-cta="hww-pillar">Review of apps built with AI</a></h3>
+        <p>The same engineering review we apply to our own work, applied to your AI-built prototype before real users touch it. <a href="/ai-built-app-review" data-cta="hww-pillar">See the review</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about-troy">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up"><h2>About Troy</h2></div>
+    <div class="prose" style="display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap">
+      <img src="/img/upfront/troy-headshot-about-square.jpg" width="120" height="120" loading="lazy" alt="Troy Shimkus, founder of Serendipity Technology" style="border-radius:50%;object-fit:cover;flex:0 0 120px">
+      <div style="flex:1 1 320px">
+        <p>Troy Shimkus founded Serendipity Technology and works directly with every client. He is a working engineer who designs the architecture, sets the security rules and answers for what ships, and he directs AI to do the heavy implementation under that review.</p>
+        <p><a href="https://www.linkedin.com/in/troyshimkus/" rel="me noopener" target="_blank">Troy on LinkedIn</a> &middot; <a href="/media">Media kit</a> &middot; <a href="/book" data-cta="hww-about">Book a call</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
      CTA BAND
 ═══════════════════════════════════════════════ -->
 <section class="cta-band" data-aos="fade-up">
@@ -798,7 +844,7 @@ include __DIR__ . '/partials/site-header.php';
     If your organization needs custom technology and you've been told you need a team or a
     big budget to do it right, let's have a conversation.
   </p>
-  <a href="mailto:troy@serendipitytech.net" class="btn-white">Schedule a call with Troy</a>
+  <a href="/book" class="btn-white" data-cta="closing">Schedule a call with Troy</a>
   <a href="mailto:troy@serendipitytech.net" class="cta-secondary-link">troy@serendipitytech.net</a>
 </section>
 

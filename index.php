@@ -60,19 +60,23 @@ $gridProjects = getGridProjects();
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
   {"@type":["ProfessionalService","LocalBusiness"],"@id":"https://serendipitytechnology.com/#org",
-   "name":"Serendipity Technology","url":"https://serendipitytechnology.com/",
-   "logo":"https://serendipitytechnology.com/img/logos/serendipity_icon_500.png",
-   "image":"https://serendipitytechnology.com/img/logos/serendipity_icon_500.png",
-   "description":"Fractional CTO leadership and custom software development, delivered by a senior engineer directing AI.",
+   "name":"Serendipity Technology","legalName":"Serendipity Holdings, LLC","url":"https://serendipitytechnology.com/",
+   "logo":{"@type":"ImageObject","url":"https://serendipitytechnology.com/img/logos/serendipity_icon_500.png","width":500,"height":500},
+   "image":["https://serendipitytechnology.com/img/logos/serendipity_icon_500.png","https://serendipitytechnology.com/img/logos/serendipity_og_1200x630.png"],
+   "slogan":"A real engineer, directing AI, shipping real software.",
+   "description":"Fractional CTO leadership, custom software development, and pre-launch review of apps built with AI, delivered by a senior engineer directing AI.",
    "telephone":"+1-407-545-6070","email":"troy@serendipitytech.net",
+   "contactPoint":{"@type":"ContactPoint","contactType":"sales","telephone":"+1-407-545-6070","email":"troy@serendipitytech.net","areaServed":"US","availableLanguage":"English"},
    "address":{"@type":"PostalAddress","addressLocality":"Volusia County","addressRegion":"FL","addressCountry":"US"},
    "areaServed":[{"@type":"State","name":"Florida"},{"@type":"Country","name":"United States"}],
+   "knowsAbout":["Fractional CTO services","Custom software development","AI-directed engineering","Security review of AI-built applications","Nonprofit and political campaign technology"],
    "founder":{"@id":"https://serendipitytechnology.com/#troy"},
-   "sameAs":["https://www.facebook.com/serendipitytech"],
+   "sameAs":["https://www.facebook.com/serendipitytech","https://www.youtube.com/@serendipitytech"],
    "hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[
-    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Fractional CTO","serviceType":"Fractional CTO","description":"Part-time technology leadership: strategy, architecture and security review, vendor decisions, hiring and contractor oversight, AI adoption.","provider":{"@id":"https://serendipitytechnology.com/#org"}}},
-    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom Software Development","serviceType":"Custom software development","description":"Web apps, internal tools, portals, workflow automation and data integration, AI-accelerated and engineered to last.","provider":{"@id":"https://serendipitytechnology.com/#org"}}}]}},
-  {"@type":"Person","@id":"https://serendipitytechnology.com/#troy","name":"Troy Shimkus","jobTitle":"Founder and Fractional CTO","worksFor":{"@id":"https://serendipitytechnology.com/#org"},"url":"https://serendipitytechnology.com/how-we-work"},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Fractional CTO","serviceType":"Fractional CTO","url":"https://serendipitytechnology.com/fractional-cto","description":"Part-time technology leadership: strategy, architecture and security review, vendor decisions, hiring and contractor oversight, AI adoption.","provider":{"@id":"https://serendipitytechnology.com/#org"}}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom Software Development","serviceType":"Custom software development","url":"https://serendipitytechnology.com/custom-software-development","description":"Web apps, internal tools, portals, workflow automation and data integration, AI-accelerated and engineered to last.","provider":{"@id":"https://serendipitytechnology.com/#org"}}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Pre-Launch Review for Apps Built With AI","serviceType":"Software security review","url":"https://serendipitytechnology.com/ai-built-app-review","description":"A written review of authentication, secrets, data exposure and payments in apps built with AI tools, with a ranked fix list.","provider":{"@id":"https://serendipitytechnology.com/#org"}}}]}},
+  {"@type":"Person","@id":"https://serendipitytechnology.com/#troy","name":"Troy Shimkus","jobTitle":"Founder and Fractional CTO","worksFor":{"@id":"https://serendipitytechnology.com/#org"},"url":"https://serendipitytechnology.com/how-we-work","image":"https://serendipitytechnology.com/img/upfront/troy-headshot-about-square.jpg","sameAs":["https://www.linkedin.com/in/troyshimkus/"],"knowsAbout":["Fractional CTO services","Custom software development","AI-directed engineering","Application security review"]},
   {"@type":"WebSite","@id":"https://serendipitytechnology.com/#site","url":"https://serendipitytechnology.com/","name":"Serendipity Technology","publisher":{"@id":"https://serendipitytechnology.com/#org"}}
   ]}
   </script>
@@ -337,12 +341,13 @@ include __DIR__ . '/partials/site-header.php';
       <h1>A real engineer, directing AI, shipping real software.</h1>
       <p class="hp-lede">As your fractional CTO or your custom software development team, I own the architecture, the security, and the final call. AI does the heavy lifting under that direction, so you get senior judgment and agency-scale output without the agency overhead.</p>
       <div class="hp-cta-row">
-        <a href="/book" class="hp-btn hp-btn-primary">Book a call</a>
+        <a href="/book" class="hp-btn hp-btn-primary" data-cta="hero">Book a call</a>
         <a href="#built" class="hp-btn hp-btn-ghost">See what we've built</a>
       </div>
       <ul class="hp-hero-offers" aria-label="What we do">
-        <li><a href="#fractional-cto"><span>Fractional CTO</span> Technical leadership, part-time</a></li>
-        <li><a href="#custom-development"><span>Custom Development</span> Software built and shipped</a></li>
+        <li><a href="/fractional-cto" data-cta="hero-card"><span>Fractional CTO</span> Technical leadership, part-time</a></li>
+        <li><a href="/custom-software-development" data-cta="hero-card"><span>Custom Software</span> Built and shipped, you own it</a></li>
+        <li><a href="/ai-built-app-review" data-cta="hero-card"><span>AI-Built App Review</span> Know what is safe to launch</a></li>
       </ul>
     </div>
     <aside class="hp-hero-panel" aria-label="How the work gets done">
@@ -473,8 +478,8 @@ include __DIR__ . '/partials/site-header.php';
           </ul>
         </div>
         <div class="hp-offer-cta">
-          <a href="/book" class="hp-btn hp-btn-primary">Book a call</a>
-          <button type="button" class="hp-link" onclick="openContactModal()">Or send a message</button>
+          <a href="/book" class="hp-btn hp-btn-primary" data-cta="offer-cto">Book a call</a>
+          <a href="/fractional-cto" class="hp-link" data-cta="offer-cto-more">How fractional CTO works</a>
         </div>
       </article>
 
@@ -499,8 +504,8 @@ include __DIR__ . '/partials/site-header.php';
           </ul>
         </div>
         <div class="hp-offer-cta">
-          <a href="/book" class="hp-btn hp-btn-primary">Book a call</a>
-          <button type="button" class="hp-link" onclick="openContactModal()">Or tell us what you need</button>
+          <a href="/book" class="hp-btn hp-btn-primary" data-cta="offer-custom">Book a call</a>
+          <a href="/custom-software-development" class="hp-link" data-cta="offer-custom-more">How custom builds work</a>
         </div>
       </article>
     </div>
@@ -549,6 +554,32 @@ include __DIR__ . '/partials/site-header.php';
   </div>
 
   <p class="hp-note">Looking for a ready-made site, check-in, or membership portal? <a href="/services/">See our packaged services</a>.</p>
+</div>
+
+<div class="hp-wrap hp-built" id="ai-review">
+  <div class="hp-head">
+    <p class="hp-eyebrow">Built something with AI?</p>
+    <h2>Know what is safe to ship, in writing.</h2>
+    <p class="hp-sub">Apps built with Lovable, Cursor, Bolt, Replit, or Claude can look finished and still leak data. We review auth, secrets, data exposure and payments before you launch.</p>
+  </div>
+  <div class="hp-product-grid">
+    <a href="/ai-built-app-review" class="hp-product" data-cta="home-ai-review">
+      <h3>Pre-launch review for apps built with AI</h3>
+      <p>A written report, a ranked fix list, and a walkthrough call.</p>
+      <span class="hp-more">See the review</span>
+    </a>
+    <a href="/insights/vibe-coded-app-security-checklist" class="hp-product">
+      <h3>A security checklist for vibe coded apps</h3>
+      <p>Eight groups of checks you can run yourself, free, no signup.</p>
+      <span class="hp-more">Read the checklist</span>
+    </a>
+    <a href="/insights/fractional-cto-cost" class="hp-product">
+      <h3>How much does a fractional CTO cost?</h3>
+      <p>The pricing models, what drives the number, and when it is worth it.</p>
+      <span class="hp-more">Read the guide</span>
+    </a>
+  </div>
+  <p class="hp-note">More plain-language guides in <a href="/insights/">Insights</a>.</p>
 </div>
 
 <section class="projects-section" id="projects">
@@ -777,7 +808,7 @@ document.getElementById('contactForm').addEventListener('submit', async function
     const data = await res.json();
 
     if (res.ok && data.status === 'ok') {
-      if (typeof gtag === 'function') { gtag('event', 'generate_lead', { form_location: 'homepage_contact' }); }
+      if (window.siteTrackLead) { siteTrackLead({ form_location: 'homepage_contact', lead_type: 'general_inquiry' }); } else if (typeof gtag === 'function') { gtag('event', 'generate_lead', { form_location: 'homepage_contact' }); }
       successMsg.classList.remove('hidden');
       successMsg.scrollIntoView({ block: 'nearest' });
       setTimeout(() => closeModal(), 3000);

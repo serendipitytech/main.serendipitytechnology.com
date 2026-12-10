@@ -23,6 +23,21 @@
 
   <link rel="canonical" href="https://serendipitytechnology.com/services/">
 
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+   {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://serendipitytechnology.com/"},{"@type":"ListItem","position":2,"name":"Services"}]},
+   {"@type":"ItemList","name":"Serendipity Technology services","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Business Websites","url":"https://serendipitytechnology.com/services/business-sites"},
+    {"@type":"ListItem","position":2,"name":"Candidate Sites","url":"https://serendipitytechnology.com/services/candidates"},
+    {"@type":"ListItem","position":3,"name":"Event Check-In","url":"https://serendipitytechnology.com/services/event-checkin"},
+    {"@type":"ListItem","position":4,"name":"Membership Portal","url":"https://serendipitytechnology.com/services/membership"},
+    {"@type":"ListItem","position":5,"name":"Upfront","url":"https://serendipitytechnology.com/services/upfront"},
+    {"@type":"ListItem","position":6,"name":"Fractional CTO","url":"https://serendipitytechnology.com/fractional-cto"},
+    {"@type":"ListItem","position":7,"name":"Custom Software Development","url":"https://serendipitytechnology.com/custom-software-development"},
+    {"@type":"ListItem","position":8,"name":"Pre-Launch Review for Apps Built With AI","url":"https://serendipitytechnology.com/ai-built-app-review"}]}
+  ]}
+  </script>
+
   <?php include __DIR__ . '/partials/service-styles.php'; ?>
   <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
   <style>
@@ -49,6 +64,11 @@
       margin-left: auto;
       margin-right: auto;
     }
+    .svc-pillar-links { list-style: none; margin: 0 auto 24px; padding: 0; max-width: 640px; display: grid; gap: 10px; text-align: left; }
+    .svc-pillar-links a { display: block; background: #fff; border: 1px solid var(--svc-border); border-radius: 10px; padding: 14px 18px; text-decoration: none; color: var(--svc-text); }
+    .svc-pillar-links a:hover { border-color: #4FC4F0; }
+    .svc-pillar-links strong { display: block; font-size: 16px; color: #1A7FAA; }
+    .svc-pillar-links span { font-size: 14px; color: var(--svc-text-muted); }
     .svc-custom-actions {
       display: flex;
       gap: 12px;
@@ -70,8 +90,8 @@ include __DIR__ . '/../partials/site-header.php';
 $hero_eyebrow        = 'Services';
 $hero_title          = 'Ready-to-launch solutions, no custom build required';
 $hero_lede           = 'Productized services from Serendipity Technology, built and proven, deployed for you within days.';
-$hero_cta_text       = 'View Custom Projects';
-$hero_cta_href       = '/projects.php';
+$hero_cta_text       = 'Custom software development';
+$hero_cta_href       = '/custom-software-development';
 $hero_secondary_text = 'Get in Touch';
 $hero_secondary_href = 'javascript:openContactModal()';
 unset($hero_bg_image, $hero_accent_text, $hero_accent_href);
@@ -122,14 +142,17 @@ include __DIR__ . '/partials/service-hero.php';
 
     <!-- Custom Work Block -->
     <div class="svc-custom-block">
-      <h3>Need something custom?</h3>
-      <p>The productized services above cover the most common needs, but not every problem fits a packaged solution. If you need something purpose-built, we do that too.</p>
+      <h3>Not a packaged product? Start here.</h3>
+      <p>The services above cover the most common needs, but not every problem fits a package. If you need senior guidance or something purpose-built, these are the three ways we work.</p>
+      <ul class="svc-pillar-links">
+        <li><a href="/fractional-cto" data-cta="services-pillar"><strong>Fractional CTO</strong><span>Part-time technology leadership for small organizations.</span></a></li>
+        <li><a href="/custom-software-development" data-cta="services-pillar"><strong>Custom software development</strong><span>Web apps, portals and workflow tools you own.</span></a></li>
+        <li><a href="/ai-built-app-review" data-cta="services-pillar"><strong>Pre-launch review for AI-built apps</strong><span>A written security review before you ship.</span></a></li>
+      </ul>
       <div class="svc-custom-actions">
-        <a href="/projects.php" class="svc-btn svc-btn-primary svc-btn-lg">
-          View Custom Projects
-        </a>
+        <a href="/book" class="svc-btn svc-btn-primary svc-btn-lg" data-cta="services-custom">Book a call</a>
         <a href="javascript:openContactModal()" class="svc-btn svc-btn-secondary svc-btn-lg">
-          Let's Talk
+          Send a message
         </a>
       </div>
     </div>

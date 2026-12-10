@@ -12,7 +12,7 @@
   <title>Submission Received | Serendipity Technology</title>
   <meta name="description" content="We received your campaign signup. We'll be in touch within 1 business day.">
   <link rel="icon" href="/img/logos/serendipity_icon_150.png">
-  <meta name="robots" content="noindex">
+  <meta name="robots" content="noindex,follow">
 
   <?php include __DIR__ . '/../partials/service-styles.php'; ?>
   <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>

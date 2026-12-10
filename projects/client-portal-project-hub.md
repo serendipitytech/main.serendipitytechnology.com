@@ -5,8 +5,9 @@ icon: clipboard-check.svg
 featured: false
 order: 7
 seo_title: "Case Study: Client Portal and Project Hub"
-related_url: /get-started
-related_label: Need something custom built? Start a project
+related_url: /custom-software-development
+related_label: See how we build custom software for small businesses and nonprofits
+case_study_of: custom-software-development
 summary: >
   One system with two faces: clients see status, files, and invoices, while
   the team runs projects, tickets, and payments behind the same screen.

@@ -18,7 +18,8 @@
 $header_always_visible = $header_always_visible ?? false;
 $header_chat_action = $header_chat_action ?? 'openContactModal()';
 ?>
-<?php include __DIR__ . '/site-tracking.php'; // GA4 + Meta Pixel + funnel events (self-gates to /services/* and /book/upfront-demo) ?>
+<?php include __DIR__ . '/site-analytics.php'; // consent + GA4 + Pixel + events (idempotent; most pages already loaded it in <head>) ?>
+<?php include __DIR__ . '/site-tracking.php'; // Upfront funnel Pixel + events (self-gates to /services/upfront and /book/upfront-demo) ?>
 <style>
   #scrollNav {
     position: fixed;
@@ -79,7 +80,7 @@ $header_chat_action = $header_chat_action ?? 'openContactModal()';
   .scroll-nav-links {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 18px;
   }
   .scroll-nav-link {
     font-size: 14px;
@@ -90,6 +91,8 @@ $header_chat_action = $header_chat_action ?? 'openContactModal()';
     white-space: nowrap;
   }
   .scroll-nav-link:hover { color: #1A7FAA; }
+  .scroll-nav-link { padding: 6px 0; }
+  .scroll-nav-book { color: #1A7FAA; font-weight: 600; }
   .scroll-nav-link:focus-visible,
   .scroll-chat-btn:focus-visible,
   .scroll-menu-btn:focus-visible,
@@ -110,7 +113,7 @@ $header_chat_action = $header_chat_action ?? 'openContactModal()';
   }
   .scroll-menu-btn:hover { color: #1A7FAA; }
   .scroll-mobile-menu { display: none; }
-  @media (max-width: 768px) {
+  @media (max-width: 1040px) {
     .scroll-nav-links { display: none; }
     .scroll-menu-btn { display: inline-flex; }
     .scroll-mobile-menu {
@@ -162,9 +165,13 @@ $header_chat_action = $header_chat_action ?? 'openContactModal()';
       <span class="scroll-title">Serendipity Technology</span>
     </a>
     <div class="scroll-nav-links">
+      <a href="/fractional-cto" class="scroll-nav-link" data-cta="header">Fractional CTO</a>
+      <a href="/custom-software-development" class="scroll-nav-link" data-cta="header">Custom Software</a>
+      <a href="/ai-built-app-review" class="scroll-nav-link" data-cta="header">AI App Review</a>
       <a href="/services/" class="scroll-nav-link">Services</a>
-      <a href="/#projects" class="scroll-nav-link">Projects</a>
-      <a href="/media" class="scroll-nav-link">Media</a>
+      <a href="/how-we-work" class="scroll-nav-link">How We Work</a>
+      <a href="/insights/" class="scroll-nav-link">Insights</a>
+      <a href="/book" class="scroll-nav-link scroll-nav-book" data-cta="header">Book a call</a>
     </div>
     <div class="scroll-nav-actions">
     <button type="button" class="scroll-menu-btn" id="scrollMenuBtn" aria-label="Menu" aria-expanded="false" aria-controls="scrollMobileMenu">
@@ -179,9 +186,13 @@ $header_chat_action = $header_chat_action ?? 'openContactModal()';
   </div>
 </nav>
 <div class="scroll-mobile-menu" id="scrollMobileMenu">
+  <a href="/fractional-cto" data-cta="header">Fractional CTO</a>
+  <a href="/custom-software-development" data-cta="header">Custom Software</a>
+  <a href="/ai-built-app-review" data-cta="header">AI App Review</a>
   <a href="/services/">Services</a>
-  <a href="/#projects">Projects</a>
-  <a href="/media">Media</a>
+  <a href="/how-we-work">How We Work</a>
+  <a href="/insights/">Insights</a>
+  <a href="/book" data-cta="header">Book a call</a>
 </div>
 <script>
   // Mobile menu disclosure: aria-expanded, Escape and outside click close it.

@@ -56,7 +56,7 @@ include __DIR__ . '/partials/site-header.php';
     <div class="svc-eyebrow">Your privacy</div>
     <h1>Privacy Policy</h1>
     <p class="lede">How we collect, use, and protect your information.</p>
-    <div class="effective">Effective 2026-07-24</div>
+    <div class="effective">Effective 2026-12-06</div>
   </div>
 </section>
 
@@ -85,7 +85,7 @@ include __DIR__ . '/partials/site-header.php';
 <ul>
 <li><strong>Strictly necessary.</strong> These keep the site working and secure, and they remember your privacy choice on this page. They do not need your consent.</li>
 <li><strong>Analytics.</strong> We use Google Analytics to understand, in aggregate, how people find and use this site, such as which pages are viewed, what kind of device is used, and the general area visitors come from. Google sets cookies (for example <code>_ga</code>) to do this. We do not use analytics data to identify you personally.</li>
-<li><strong>Advertising.</strong> On our Upfront pages we use the Meta (Facebook) Pixel to measure how our ads perform and to show our ads to people who have visited those pages. Meta sets cookies (for example <code>_fbp</code>) and may use other identifiers for this. Under some state privacy laws this can count as &ldquo;sharing&rdquo; personal information for cross-context behavioral advertising, which is why we give you the opt-out below. If you opt out, or your browser sends Global Privacy Control, the Meta Pixel is not loaded.</li>
+<li><strong>Advertising.</strong> Across this website we use the Meta (Facebook) Pixel to measure how our ads and content perform and to show our ads to people who have visited our pages. The Pixel also records actions such as clicking a call-to-action button, reading an article to the end, and submitting a contact or booking form (we send the type of action and the page, never the contents of a form). Meta sets cookies (for example <code>_fbp</code>) and may use other identifiers for this. Under some state privacy laws this can count as &ldquo;sharing&rdquo; personal information for cross-context behavioral advertising, which is why we give you the opt-out below. If you opt out, or your browser sends Global Privacy Control, the Meta Pixel is not loaded.</li>
 </ul>
 <h3>Your choices</h3>
 <p>Analytics and advertising cookies are on by default. You can opt out at any time with the button below or from the cookie notice on the site. We also honor the Global Privacy Control (GPC) signal: if your browser sends GPC, we automatically turn advertising cookies off for you (the Meta Pixel does not load).</p>
@@ -96,7 +96,7 @@ include __DIR__ . '/partials/site-header.php';
 </div>
 
     <h2>How we use tracking</h2>
-    <p>Our website uses Google Analytics 4 to measure which pages are visited, and, on our Upfront pages, the Meta (Facebook) Pixel to measure how our ads perform. These tools set cookies and collect information such as pages viewed, buttons clicked, device and browser details, approximate location, and the campaign link you arrived from. When you book a demo through our scheduling page (powered by Cal.com, hosted by us), we receive the name, email address, time, and any notes you enter, and we record that a booking occurred so we can measure which ads lead to demos. Meta and Google may use this information under their own privacy policies; we do not sell it.</p>
+    <p>Our website uses Google Analytics 4 to measure which pages are visited, and, across the site, the Meta (Facebook) Pixel to measure how our ads and content perform. These tools set cookies and collect information such as pages viewed, buttons clicked, device and browser details, approximate location, and the campaign link you arrived from. When you book a demo through our scheduling page (powered by Cal.com, hosted by us), we receive the name, email address, time, and any notes you enter, and we record that a booking occurred (the fact of the booking and which page led to it, not the details you enter) so we can measure which pages and ads lead to calls. Meta and Google may use this information under their own privacy policies; we do not sell it.</p>
     <p><strong>To opt out:</strong> use the button in the <a href="#cookies">Cookies, Analytics and Advertising</a> section above or the cookie notice on the site, send Global Privacy Control from your browser, adjust your ad preferences at <a href="https://www.facebook.com/adpreferences">facebook.com/adpreferences</a>, or email us and we will help.</p>
 
     <h2>SMS / text messaging</h2>

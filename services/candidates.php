@@ -223,7 +223,7 @@ $faq_items = [
   ],
   [
     'q' => 'What if I need a multi-page site or more advanced features?',
-    'a' => 'The Candidate Package is intentionally a single page. For multi-page campaigns, complex donation flows, custom integrations, or larger design needs, contact us about a custom build or look at our <a href="/services/business-sites">Business Site packages</a>.',
+    'a' => 'The Candidate Package is intentionally a single page. For multi-page campaigns, complex donation flows, custom integrations, or larger design needs, contact us about a custom build or look at our <a href="/services/business-sites">Business Site packages</a>. Running a bigger operation, like a county party or a multi-race slate? See <a href="/insights/fractional-cto-for-political-campaigns">what a fractional CTO does for campaigns</a>.',
   ],
 ];
 include __DIR__ . '/partials/service-faq.php';
@@ -417,7 +417,7 @@ document.getElementById('candidateContactForm').addEventListener('submit', async
     var result = await response.json();
 
     if (result.success) {
-      if (typeof gtag === 'function') { gtag('event', 'generate_lead', { form_location: 'service_candidates' }); }
+      if (window.siteTrackLead) { siteTrackLead({ form_location: 'service_candidates', lead_type: 'general_inquiry' }); } else if (typeof gtag === 'function') { gtag('event', 'generate_lead', { form_location: 'service_candidates' }); }
       msg.style.display = 'block';
       msg.style.background = '#f0fdf4';
       msg.style.border = '1px solid #bbf7d0';

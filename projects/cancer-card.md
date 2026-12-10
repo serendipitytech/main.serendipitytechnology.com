@@ -5,8 +5,9 @@ icon: group.svg
 featured: true
 order: 1
 seo_title: "Case Study: The Cancer Card, a Custom Web App"
-related_url: /get-started
-related_label: Need something custom built? Start a project
+related_url: /custom-software-development
+related_label: See how we build custom software for small businesses and nonprofits
+case_study_of: custom-software-development
 summary: >
   A mobile app that turns asking for help during cancer treatment into a
   simple, low-guilt exchange, so patients can request what they need and stay

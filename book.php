@@ -185,12 +185,39 @@ include __DIR__ . '/partials/site-header.php';
       calLink: EVENTS[key],
       config: { layout: "month_view" }
     });
+    watchBooking(key);
     Cal.ns[key]("ui", {
       theme: "light",
       cssVarsPerTheme: { light: { "cal-brand": "#1A7FAA" } },
       hideEventTypeDetails: true,
       layout: "month_view"
     });
+  }
+
+  // ---- Booking-complete tracking (2026-12 SEO wave) -------------------------------------------------
+  // Fires once per completed booking. discovery + intro are prospect calls: generate_lead (GA4 key event)
+  // + Meta Lead via the shared siteTrackLead helper (consent-gated, shared eventID). client-call is an
+  // EXISTING client booking: cta_click only, never a lead (would inflate the funnel). Meta Schedule is
+  // deliberately NOT sent here: it is the Upfront campaign's optimization signal.
+  var bookedFlags = {};
+  function onBooked(key) {
+    if (bookedFlags[key]) return;
+    bookedFlags[key] = true;
+    if (key === "client-call") {
+      try { gtag("event", "cta_click", { cta_location: "booking_complete", cta_destination: "/book", cta_text: "client_call_booked", pillar: "none", content_group: "conversion" }); } catch (e) {}
+      return;
+    }
+    if (window.siteTrackLead) {
+      siteTrackLead({ form_location: "book_call", lead_type: key === "intro" ? "intro_call" : "discovery_call" });
+    } else {
+      try { gtag("event", "generate_lead", { form_location: "book_call", lead_type: key === "intro" ? "intro_call" : "discovery_call" }); } catch (e) {}
+    }
+  }
+  function watchBooking(key) {
+    try {
+      Cal.ns[key]("on", { action: "bookingSuccessfulV2", callback: function () { onBooked(key); } });
+      Cal.ns[key]("on", { action: "bookingSuccessful", callback: function () { onBooked(key); } });
+    } catch (e) {}
   }
 
   function showCalendar(key) {

@@ -852,7 +852,7 @@ document.getElementById('contactForm').addEventListener('submit', async function
     const result = await response.json();
 
     if (result.success) {
-      if (typeof gtag === 'function') { gtag('event', 'generate_lead', { form_location: 'websites_contact' }); }
+      if (window.siteTrackLead) { siteTrackLead({ form_location: 'websites_contact', lead_type: 'general_inquiry' }); } else if (typeof gtag === 'function') { gtag('event', 'generate_lead', { form_location: 'websites_contact' }); }
       msg.className = 'mb-4 p-3 rounded-lg text-sm bg-green-50 text-green-700 border border-green-200';
       msg.textContent = "Thanks! We'll be in touch within 24 hours.";
       msg.classList.remove('hidden');

@@ -17,6 +17,7 @@ $error = trim($_GET['error'] ?? '');
   <title>Campaign Signup | Serendipity Technology</title>
   <meta name="description" content="Start your campaign website. Tell us about your race and we'll get your site live in days.">
   <link rel="icon" href="/img/logos/serendipity_icon_150.png">
+  <meta name="robots" content="noindex,follow">
   <link rel="canonical" href="https://serendipitytechnology.com/services/candidates/signup">
 
   <?php include __DIR__ . '/../partials/service-styles.php'; ?>

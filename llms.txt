@@ -10,6 +10,7 @@ Serendipity Technology is led by Troy Shimkus, a working engineer who practices 
 
 - **Fractional CTO**: Part-time technology leadership for organizations that cannot hire a full-time CTO. Strategy, architecture and security review, vendor decisions, hiring and contractor oversight, and AI adoption.
 - **Custom Software Development**: Web apps, internal tools, portals, workflow automation, and data integration, AI-accelerated and engineered to last.
+- **Pre-launch review for apps built with AI**: A written review of authentication, secrets, data exposure and payments in apps built with tools like Lovable, Cursor, Bolt and Claude, with a ranked fix list.
 
 ## What we have built
 
@@ -21,6 +22,10 @@ Serendipity Technology is led by Troy Shimkus, a working engineer who practices 
 ## Key pages
 
 - Home: https://serendipitytechnology.com/
+- Fractional CTO: https://serendipitytechnology.com/fractional-cto
+- Custom software development: https://serendipitytechnology.com/custom-software-development
+- Pre-launch review for AI-built apps: https://serendipitytechnology.com/ai-built-app-review
+- Insights (guides): https://serendipitytechnology.com/insights/
 - How we work: https://serendipitytechnology.com/how-we-work
 - Book a call: https://serendipitytechnology.com/book
 - Packaged services: https://serendipitytechnology.com/services/

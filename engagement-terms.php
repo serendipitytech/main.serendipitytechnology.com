@@ -22,6 +22,7 @@
   <meta property="og:url" content="https://serendipitytechnology.com/engagement-terms">
   <meta property="og:image" content="https://serendipitytechnology.com/img/logos/serendipity_icon_500.png">
 
+  <meta name="robots" content="noindex,follow">
   <link rel="canonical" href="https://serendipitytechnology.com/engagement-terms">
 
   <?php include __DIR__ . '/services/partials/service-styles.php'; ?>
