@@ -1,7 +1,7 @@
 # /fractional-cto
 
 **Title:** Fractional CTO for Small Business and Nonprofits
-**Meta description:** Part-time CTO leadership from a working engineer: architecture, security review, vendor and hiring calls, AI adoption. Flat monthly. Book a call.
+**Meta description:** Part-time CTO leadership from a working engineer: architecture, security review, vendor and hiring calls, AI adoption. Hourly or monthly retainer. Book a call.
 **H1:** Fractional CTO for small businesses and nonprofits
 **Primary query:** fractional cto for small business
 **Schema (builder):** ProfessionalService ref #org, Service "Fractional CTO", Person #troy, FAQPage (FAQ below is visible), BreadcrumbList (Home > Fractional CTO)
@@ -50,7 +50,7 @@ Deliverables, not adjectives.
 
 **Project-based.** A defined stretch of leadership around one thing: a platform migration, a security cleanup, a build you want done right. Good when you have a specific problem and an end date.
 
-Every engagement is a flat monthly fee or a fixed project scope. No surprise hours, no meter running while you ask a question. [TROY: price?]
+Rates are $200 per hour, or $175 per hour on a monthly retainer of 10 hours or more. We agree on scope up front and you see what you're getting in writing before you commit.
 
 ## 5. How it starts
 
@@ -67,7 +67,7 @@ We'd rather show you than tell you. A few things that came out of this kind of w
 - A multi-store commerce platform was built from scratch and is still running. Read the [case study](/project.php?slug=custom-ecommerce-platform).
 - A client portal and project hub keeps a small team and its clients on the same page. See the [case study](/project.php?slug=client-portal-project-hub).
 
-[TROY: approve naming a nonprofit or campaign client / publish a sample review?]
+Organizations we've worked with include Foundations to Freedom (some bits of work, not a flagship engagement), the Florida Data Director Council, [Island Breeze Creations](https://islandbreezecreations.com), [Ictus Limited](https://ictuslimited.com), [MyBandStuff](https://mybandstuff.com), [Deltona Strong](https://deltonastrong.org), and Naturally Simple Solutions, a local plant distributor. We keep political organizations and campaigns anonymous.
 
 ## 7. About Troy
 
@@ -75,12 +75,12 @@ Troy Shimkus founded Serendipity Technology and works directly with every client
 
 Based in Volusia County, Florida. Working with organizations across Central Florida and beyond.
 
-[TROY: bio line, photo, LinkedIn URL?]
+[Troy on LinkedIn](https://www.linkedin.com/in/troyshimkus/)
 
 ## 8. FAQ
 
 **How much does a fractional CTO cost?**
-It depends on how many hours of senior time you need and how much is at stake. We explain the pricing models and what drives the number in [our cost guide](/insights/fractional-cto-cost). For our own engagements, we scope first and quote a flat fee. [TROY: price?]
+It depends on how many hours of senior time you need and how much is at stake. We explain the pricing models and what drives the number in [our cost guide](/insights/fractional-cto-cost). For our own engagements, our rate is $200 per hour, or $175 per hour on a monthly retainer of 10 hours or more.
 
 **How is this different from hiring a full-time CTO?**
 A full-time CTO is a great fit when technology is your product and you have a team to lead. Most small organizations need the judgment, not the headcount. We compare the options honestly in [fractional vs full-time vs agency](/insights/fractional-cto-vs-full-time-cto-vs-agency).
@@ -106,4 +106,4 @@ Tell us what you're running and what worries you. We'll tell you plainly whether
 **Related:** [What a fractional CTO costs](/insights/fractional-cto-cost) · [For nonprofits](/insights/fractional-cto-for-nonprofits) · [For political campaigns](/insights/fractional-cto-for-political-campaigns) · [Custom software development](/custom-software-development) · [AI-built app review](/ai-built-app-review)
 
 ---
-**[TROY] placeholders on this page:** `[TROY: price?]` (x2), `[TROY: approve naming a nonprofit or campaign client / publish a sample review?]`, `[TROY: bio line, photo, LinkedIn URL?]`
+**[TROY] placeholders on this page:** none

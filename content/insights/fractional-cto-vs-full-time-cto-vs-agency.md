@@ -20,7 +20,7 @@ You've got a technology problem and three obvious ways to throw people at it. Ea
 
 | | Fractional CTO | Full-time CTO | Dev agency |
 |---|---|---|---|
-| **Cost shape** | Flat monthly or project fee | Salary, benefits, often equity | Project fee or hourly |
+| **Cost shape** | Hourly or monthly retainer | Salary, benefits, often equity | Project fee or hourly |
 | **Commitment** | Short term, adjustable | Long, hard to undo | Per project |
 | **Control** | You keep it; they advise or direct | Highest, it's your employee | Moderate; scope drives it |
 | **Speed to start** | Days to weeks | Months to hire | Weeks |

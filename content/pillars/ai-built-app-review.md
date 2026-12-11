@@ -14,7 +14,7 @@ Know what's safe to ship, in writing.
 
 You built something real with AI tools, and it works. Before real customers, real payments, or real member data touch it, have a senior engineer go through it and tell you what's solid, what's risky, and what to fix first.
 
-[Book a scoping call](/book)
+[Book a call to review your app](/book)
 
 ## 2. Who this is for
 
@@ -45,7 +45,7 @@ Plain language, one line each.
 - A **30-minute walkthrough call** to go through it together.
 - An **optional fix-it engagement** if you'd like us to do the repairs.
 
-Price and turnaround: [TROY: price and turnaround?]
+<!-- AI App Review pricing pending Troy strategy decision -->
 
 ## 5. How it works
 
@@ -78,8 +78,12 @@ Apps built with Lovable, Cursor, Bolt, Replit, v0, Claude Code, ChatGPT, and sim
 
 ## 9. FAQ
 
-**How much does it cost?**
-It depends on the size of the app and what it handles. We scope it on a short call and quote a fixed fee. [TROY: price?]
+**What do I get?**
+A plain-language written report, a ranked fix list (critical, high, medium), and a walkthrough call to go through it together. Fixing the problems is a separate, optional engagement.
+
+**How long does it take?**
+It depends on the size of the app and what it handles. On the first call we'll tell you what we need and what to expect.
+<!-- AI App Review pricing pending Troy strategy decision -->
 
 **What do I need to share?**
 Access to the code (read-only is fine) and a short description of what the app does and who uses it. We'll tell you exactly what's needed on the scoping call.
@@ -100,9 +104,9 @@ No, and we'd rather say so up front. It's a senior engineer's code and configura
 
 Before you launch, get it looked at by someone who'll tell you the truth.
 
-[Book a scoping call](/book)
+[Book a call to review your app](/book)
 
 **Related:** [Custom software development](/custom-software-development) · [Fractional CTO](/fractional-cto)
 
 ---
-**[TROY] placeholders on this page:** `[TROY: price and turnaround?]`, `[TROY: publish a sanitized sample review excerpt?]`, `[TROY: price?]`
+**[TROY] placeholders on this page:** `[TROY: publish a sanitized sample review excerpt?]`

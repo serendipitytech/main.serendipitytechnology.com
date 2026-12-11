@@ -62,7 +62,8 @@ We're engineers, not lawyers, and this isn't legal advice. Talk to counsel for y
 
 You can do much of this yourself if you're patient and the stakes are modest: a simple tool, no payments, no sensitive data. Budget real time for hosting, security, and testing. It takes longer than building the prototype did, and that surprises most people.
 
-Get help when the app handles money or personal data, when the stakes for your organization are high, or when you've worked through the checklist and gave "I don't know" for several items. Options range from a one-time review to ongoing help. A [review](/ai-built-app-review) tells you where you stand. If the app is too shaky, a [custom rebuild](/custom-software-development) of the weak parts may make more sense. And if you want ongoing guidance, that's what a [fractional CTO](/fractional-cto) is for. [TROY: price?]
+Get help when the app handles money or personal data, when the stakes for your organization are high, or when you've worked through the checklist and gave "I don't know" for several items. Options range from a one-time review to ongoing help. A [review](/ai-built-app-review) tells you where you stand. If the app is too shaky, a [custom rebuild](/custom-software-development) of the weak parts may make more sense. And if you want ongoing guidance, that's what a [fractional CTO](/fractional-cto) is for.
+<!-- AI App Review pricing pending Troy strategy decision -->
 
 ## A simple launch-day list
 
@@ -83,4 +84,4 @@ Not sure you're ready? [Book a scoping call](/book) and we'll tell you.
 **Related:** [AI-built app review](/ai-built-app-review) · [Security checklist](/insights/vibe-coded-app-security-checklist) · [Custom software development](/custom-software-development)
 
 ---
-**[TROY] placeholders on this page:** `[TROY: price?]`
+**[TROY] placeholders on this page:** none

@@ -30,7 +30,7 @@ If you're not sure which of these you need, that's normal. Most projects start w
 ## 3. How an engagement runs
 
 1. **Discovery.** We learn how the work actually happens, not how the org chart says it happens. Usually one or two conversations and a look at what you use today.
-2. **Fixed-scope proposal.** A written scope, a timeline, and a price. You know what you're buying before we write code. [TROY: price?]
+2. **Fixed-scope proposal.** A written scope, a timeline, and a price. You know what you're buying before we write code. Pricing is scoped and quoted per project after a short discovery call.
 3. **Weekly demos.** You see working software every week. If we're heading the wrong way, we find out in days, not months.
 4. **Handoff.** You get the code, the data, the documentation, and the logins. No lock-in. If you want us to keep maintaining it, great. If you don't, you're not stuck.
 
@@ -52,7 +52,7 @@ Real systems, still running:
 - **A membership database** for an organization that didn't want per-member fees. [How it works](/project.php?slug=custom-membership-platform).
 - **Upfront**, our own CRM product, built and run by us. [See the product](/services/upfront).
 
-[TROY: approve naming any client behind these case studies?]
+We've done software and web work for organizations including [Island Breeze Creations](https://islandbreezecreations.com), [Ictus Limited](https://ictuslimited.com), [MyBandStuff](https://mybandstuff.com), [Deltona Strong](https://deltonastrong.org), and Naturally Simple Solutions, a local plant distributor that sells to grocery stores from local growers. We've also done some smaller bits of work for Foundations to Freedom and the Florida Data Director Council.
 
 ## 6. Local, and beyond
 
@@ -67,7 +67,7 @@ We built a few products ourselves for exactly that reason: [membership software]
 ## 8. FAQ
 
 **How much does custom software cost?**
-It depends on scope, integrations, data sensitivity, and what happens after launch. Our [cost guide](/insights/custom-software-cost-small-business) walks through the drivers. For a quote on your project, [book a call](/book). [TROY: price?]
+It depends on scope, integrations, data sensitivity, and what happens after launch. Our [cost guide](/insights/custom-software-cost-small-business) walks through the drivers. For a quote on your project, [book a call](/book). We don't publish a price for custom work. Each project is scoped and quoted after a short discovery call.
 
 **How long does it take?**
 Small tools can ship in weeks. Larger systems take a few months. We'll give you a timeline in the proposal and show progress every week.
@@ -93,4 +93,4 @@ Describe the problem. We'll tell you if software is the answer and what it would
 **Related:** [Fractional CTO](/fractional-cto) · [AI-built app review](/ai-built-app-review) · [Custom software cost guide](/insights/custom-software-cost-small-business)
 
 ---
-**[TROY] placeholders on this page:** `[TROY: price?]` (x2), `[TROY: approve naming any client behind these case studies?]`
+**[TROY] placeholders on this page:** none

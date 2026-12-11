@@ -33,7 +33,7 @@ A fractional CTO acts as the organization's technology leader on a part-time bas
 
 ## Budget framing
 
-A full-time technology hire is rarely realistic for a nonprofit in the $100K to $2M range. A fractional engagement gives you senior judgment as a line item the board can understand: a flat monthly fee instead of a salary, benefits, and a search. And it can replace the unplanned cost of a bad tool choice or a data scare. [TROY: price?]
+A full-time technology hire is rarely realistic for a nonprofit in the $100K to $2M range. A fractional engagement gives you senior judgment as a line item the board can understand: a predictable monthly retainer instead of a salary, benefits, and a search. And it can replace the unplanned cost of a bad tool choice or a data scare. Our rate is $200 per hour, or $175 per hour on a monthly retainer of 10 hours or more.
 
 We'll also say the quiet part: if an off-the-shelf tool does the job, we'll tell you to buy it. Our job is to keep your money on the mission.
 
@@ -51,7 +51,7 @@ These are composites of the kind of work we see, not specific clients.
 
 A Florida nonprofit we worked with replaced paper sign-in sheets with QR-based check-in at its events. Check-in went from about 45 minutes to about 3. That was one decision, made with the right information.
 
-[TROY: approve naming a nonprofit client / sample review?]
+Nonprofits we've worked with include Deltona Strong and, on some smaller bits of work, Foundations to Freedom.
 
 ## How to engage
 
@@ -79,4 +79,4 @@ Great. We work alongside them, take pressure off them, and make sure their knowl
 **Related:** [Fractional CTO](/fractional-cto) · [What it costs](/insights/fractional-cto-cost) · [Fractional CTO vs full-time vs agency](/insights/fractional-cto-vs-full-time-cto-vs-agency) · [Membership software](/services/membership)
 
 ---
-**[TROY] placeholders on this page:** `[TROY: price?]`, `[TROY: approve naming a nonprofit client / sample review?]`
+**[TROY] placeholders on this page:** none

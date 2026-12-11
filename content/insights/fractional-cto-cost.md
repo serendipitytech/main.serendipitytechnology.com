@@ -37,7 +37,7 @@ Some arrangements blend them, for example a retainer plus a fixed fee for a larg
 
 ## What an engagement looks like with us
 
-We scope first, then quote a flat monthly fee or a fixed project price. No meter running while you ask a question. You'll see what you get each month in writing before you commit. [TROY: price?]
+Our rate is $200 per hour, or $175 per hour on a monthly retainer of 10 hours or more. We scope first, and you'll see what you get each month in writing before you commit.
 
 ## When it's not worth it
 
@@ -83,4 +83,4 @@ Want a scoped quote instead of a range? [Book a call](/book) and tell us what yo
 **Related:** [Fractional CTO](/fractional-cto) · [Fractional CTO for nonprofits](/insights/fractional-cto-for-nonprofits) · [For political campaigns](/insights/fractional-cto-for-political-campaigns) · [vs full-time vs agency](/insights/fractional-cto-vs-full-time-cto-vs-agency)
 
 ---
-**[TROY] placeholders on this page:** `[TROY: sourced market range for fractional CTO retainers and hourly rates?]`, `[TROY: price?]`, `[TROY: sourced figure?]`
+**[TROY] placeholders on this page:** `[TROY: sourced market range for fractional CTO retainers and hourly rates? Do not publish a number without a source.]`, `[TROY: sourced figure?]`

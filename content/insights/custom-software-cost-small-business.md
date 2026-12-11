@@ -68,7 +68,7 @@ These describe the shape of a project, not our prices.
 
 **A larger platform.** Many user types, payments, heavy data, multiple integrations, higher security demands. Think multi-store commerce. A real investment, usually built in phases.
 
-[TROY: price?] for how we'd price each.
+We don't publish a number for these. Each project is scoped and quoted after a short discovery call.
 
 ## Should you build at all?
 
@@ -92,4 +92,4 @@ Want a scoped quote? [Book a call](/book) and describe the problem. Or read abou
 **Related:** [Custom software development](/custom-software-development) · [Fractional CTO cost](/insights/fractional-cto-cost) · [Fractional CTO vs full-time vs agency](/insights/fractional-cto-vs-full-time-cto-vs-agency) · [Services](/services/)
 
 ---
-**[TROY] placeholders on this page:** `[TROY: sourced market ranges for small, medium, and large custom builds?]`, `[TROY: rule of thumb for annual maintenance as a share of build cost?]`, `[TROY: price?]`
+**[TROY] placeholders on this page:** `[TROY: sourced market ranges for small, medium, and large custom builds? Do not publish numbers without a source.]`, `[TROY: rule of thumb for annual maintenance as a share of build cost, if you want to state one?]`

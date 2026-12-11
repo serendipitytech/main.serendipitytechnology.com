@@ -49,8 +49,6 @@ A few habits protect a campaign better than most expensive tools.
 
 Our own work in this space includes campaign website tools and a civic data product. See our [candidate websites](/services/candidates) and [PrecinctWins](https://precinctwins.com), both built and run by Serendipity. We've also supported a county-level political organization's email program, which grew to 180,000+ contacts at better than 99% deliverability. We don't name clients, and we keep each organization's data completely separate.
 
-[TROY: approve naming a campaign client / sample review?]
-
 ## What a first 30 days looks like
 
 1. Inventory of tools, vendors, and who has access.
@@ -58,7 +56,7 @@ Our own work in this space includes campaign website tools and a civic data prod
 3. A short list of fixes ranked by risk and cost.
 4. A simple plan for the rest of the cycle.
 
-For cost context, see [what a fractional CTO costs](/insights/fractional-cto-cost). [TROY: price?]
+For cost context, see [what a fractional CTO costs](/insights/fractional-cto-cost). Our rate is $200 per hour, or $175 per hour on a monthly retainer of 10 hours or more.
 
 ## Next step
 
@@ -67,4 +65,4 @@ Campaigns move fast, so reach out early. [Book a call](/book).
 **Related:** [Fractional CTO](/fractional-cto) · [Candidate websites](/services/candidates) · [What a fractional CTO costs](/insights/fractional-cto-cost)
 
 ---
-**[TROY] placeholders on this page:** `[TROY: approve naming a campaign client / sample review?]`, `[TROY: price?]`
+**[TROY] placeholders on this page:** none
