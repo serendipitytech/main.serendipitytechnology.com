@@ -64,7 +64,15 @@ We're not going to invent a case study. Here's what AI-built apps commonly turn 
 - No backups, or backups nobody has tested.
 - File uploads that accept anything.
 
-[TROY: publish a sanitized sample review excerpt?]
+**A representative excerpt, client and app anonymized.**
+
+> **Critical: missing authorization on a destructive endpoint.** The API route that deletes records checked that the caller was logged in, but not that the record belonged to them. Any signed-in user could delete another user's data by changing an ID in the request. *Fix:* check ownership on the server for every read, change, and delete, and add a test that proves one user can't touch another's records.
+>
+> **High: personal data stored with no retention or deletion path.** The app kept names, contact details, and free-text notes indefinitely, with no way for a user to ask for removal and no schedule for purging old records. *Fix:* define a retention period, build a real deletion flow, and remove data from backups on the same schedule.
+>
+> **High: a price manipulation path in checkout.** The order total was calculated in the browser and trusted by the server, so the amount charged could be changed before payment. *Fix:* calculate prices and totals on the server from the catalog, and ignore any amount the browser sends.
+>
+> **Medium: no rate limiting on a public endpoint, and an unverified backup.** The sign-up and password-reset routes accepted unlimited requests, and the nightly backup had never been restored as a test. *Fix:* add per-IP and per-account limits, and run a restore drill so you know the backup actually works.
 
 ## 7. Platforms covered
 
@@ -108,5 +116,3 @@ Before you launch, get it looked at by someone who'll tell you the truth.
 
 **Related:** [Custom software development](/custom-software-development) · [Fractional CTO](/fractional-cto)
 
----
-**[TROY] placeholders on this page:** `[TROY: publish a sanitized sample review excerpt?]`

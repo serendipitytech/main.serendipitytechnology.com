@@ -28,7 +28,7 @@ Most people who call us are in one of these spots.
 
 **Your organization has outgrown its tools.** Spreadsheets, five logins, a donor list in three places. You know it's a mess. You don't know which fix matters most.
 
-If you're a small business with 10 to 50 people, a nonprofit, a county party, or a campaign, this is the size of organization we work with every day.
+If you're a small business with 10 to 50 people, a nonprofit, a local political organization, or a campaign, this is the size of organization we work with every day.
 
 ## 3. What you get each month
 
@@ -63,7 +63,7 @@ Rates are $200 per hour, or $175 per hour on a monthly retainer of 10 hours or m
 We'd rather show you than tell you. A few things that came out of this kind of work:
 
 - A Florida nonprofit replaced paper sign-in sheets with QR-based event check-in. Check-in went from about 45 minutes to about 3.
-- A county-level political organization moved to a campaign email platform handling 180,000+ contacts at better than 99% deliverability.
+- A county-level political organization moved its newsletter to a modern email platform and delivered at better than 99% on its first live send.
 - A multi-store commerce platform was built from scratch and is still running. Read the [case study](/project.php?slug=custom-ecommerce-platform).
 - A client portal and project hub keeps a small team and its clients on the same page. See the [case study](/project.php?slug=client-portal-project-hub).
 

@@ -10,7 +10,7 @@
 
 A campaign is a startup with a hard deadline and no second chances. You build the organization, the website, the data operation, and the fundraising pipeline in months, then it all goes away on election day. That's a tough setup for technology decisions.
 
-A [fractional CTO](/fractional-cto) gives a campaign or county party senior technology judgment without a full-time hire. This guide is about the technology, and it applies to any candidate or organization, regardless of party.
+A [fractional CTO](/fractional-cto) gives a campaign or local political organization senior technology judgment without a full-time hire. This guide is about the technology, and it applies to any candidate or organization, regardless of party.
 
 ## Why campaigns have a compressed tech problem
 
@@ -47,7 +47,7 @@ A few habits protect a campaign better than most expensive tools.
 
 ## Proof
 
-Our own work in this space includes campaign website tools and a civic data product. See our [candidate websites](/services/candidates) and [PrecinctWins](https://precinctwins.com), both built and run by Serendipity. We've also supported a county-level political organization's email program, which grew to 180,000+ contacts at better than 99% deliverability. We don't name clients, and we keep each organization's data completely separate.
+Our own work in this space includes campaign website tools and a civic data product. See our [candidate websites](/services/candidates) and [PrecinctWins](https://precinctwins.com), both built and run by Serendipity. We've also supported a county-level political organization's email program, delivered at better than 99% on its first live send. We don't name clients, and we keep each organization's data completely separate.
 
 ## What a first 30 days looks like
 
