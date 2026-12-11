@@ -88,11 +88,9 @@
       padding: 18px 22px;
       text-align: center;
     }
-    .rate-card .rate-box.discount { background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%); border-color: #6ee7b7; }
     .rate-card .label { font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 6px; }
     .rate-card .rate { font-size: 26px; font-weight: 800; color: #111827; }
     .rate-card .sub { font-size: 12.5px; color: #6b7280; margin-top: 4px; }
-    .rate-card .rate-box.discount .rate { color: #065f46; }
 
     table.terms-table {
       width: 100%;
@@ -164,17 +162,9 @@ include __DIR__ . '/partials/site-header.php';
         <div class="rate">$225 / hr</div>
         <div class="sub">Default published rate</div>
       </div>
-      <div class="rate-box discount">
-        <div class="label">Democratic &amp; civic discount</div>
-        <div class="rate">$112.50 / hr</div>
-        <div class="sub">50% off for democratically-aligned causes</div>
-      </div>
     </div>
 
-    <p>
-      The Democratic and civic discount applies to Democratic clubs and caucuses, county and state Democratic infrastructure, and democratically-aligned 501(c) civic organizations, including the Volusia County Democratic Black Caucus, NW Dems, the Volusia County Democratic clubs and caucuses, and similar mission-aligned organizations. Eligibility confirmed at engagement start.
-    </p>
-    <p><strong>Billing increments:</strong> 15 minutes ($28.13 / 15 min at discounted rate)</p>
+    <p><strong>Billing increments:</strong> 15 minutes ($56.25 / 15 min)</p>
   </div>
 </section>
 
