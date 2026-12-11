@@ -52,7 +52,7 @@ Real systems, still running:
 - **A membership database** for an organization that didn't want per-member fees. [How it works](/project.php?slug=custom-membership-platform).
 - **Upfront**, our own CRM product, built and run by us. [See the product](/services/upfront).
 
-We've done software and web work for organizations including [Island Breeze Creations](https://islandbreezecreations.com), [Ictus Limited](https://ictuslimited.com), [MyBandStuff](https://mybandstuff.com), [Deltona Strong](https://deltonastrong.org), and Naturally Simple Solutions, a local plant distributor that sells to grocery stores from local growers. We've also done some smaller bits of work for Foundations to Freedom and the Florida Data Director Council.
+We've done software and web work for organizations including [Island Breeze Creations](https://islandbreezecreations.com), [Ictus Limited](https://ictuslimited.com), [MyBandStuff](https://mybandstuff.com), [Deltona Strong](https://deltonastrong.org), and Naturally Simple Solutions, a local plant distributor that sells to grocery stores from local growers. We've also done some bits of work for Foundations to Freedom, and we've worked with the Florida Data Director Council.
 
 ## 6. Local, and beyond
 

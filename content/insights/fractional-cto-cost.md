@@ -10,7 +10,7 @@
 
 ## The short answer
 
-A fractional CTO costs less than a full-time executive and more than a freelancer, and the real number depends on how many hours of senior judgment you need each month. Market pricing varies a lot by seniority, region, and scope. [TROY: sourced market range for fractional CTO retainers and hourly rates? Do not publish a number without a source.]
+A fractional CTO costs less than a full-time executive and more than a freelancer, and the real number depends on how many hours of senior judgment you need each month. Market pricing varies a lot by seniority, region, and scope. Independent benchmarks put US fractional CTO rates in a wide band. GoFractional's 2026 US data centers on roughly $200 an hour, with most rates between about $150 and $250. On a monthly retainer that commonly lands around $9,000 to $16,000 at ten to sixteen hours a week, with lighter advisory work running lower and near-full-time interim roles much higher. Those are market ranges, not our rate.
 
 Rather than hand you a number that's wrong for your situation, here's how the pricing actually works so you can read any proposal you get.
 
@@ -68,7 +68,7 @@ Good answers are specific. Vague ones tell you something too.
 ## FAQ
 
 **How much does a CTO cost?**
-A full-time CTO is a senior executive hire with salary, benefits, and often equity, and the market range is wide. [TROY: sourced figure?] A fractional CTO gives you part of that expertise for a fraction of the commitment.
+A full-time CTO is a senior executive hire with salary, benefits, and often equity, and the market range is wide. A full-time CTO is a far bigger commitment. For a small, non-venture-backed company, public salary benchmarks (Salary.com, Kruze Consulting) put base salary at about $150,000 to $250,000, with total cash usually higher and equity on top. National averages across all company sizes sit higher still, around $300,000 by some sources, pulled up by large and late-stage firms. These are outside market figures, not our prices. A fractional CTO gives you part of that expertise for a fraction of the commitment.
 
 **Are fractional executives worth it?**
 They're worth it when you need senior judgment but not a full-time seat, and when the deliverables are clear. They're not a fit when you need a full team or have no real decisions to make.
@@ -83,4 +83,4 @@ Want a scoped quote instead of a range? [Book a call](/book) and tell us what yo
 **Related:** [Fractional CTO](/fractional-cto) · [Fractional CTO for nonprofits](/insights/fractional-cto-for-nonprofits) · [For political campaigns](/insights/fractional-cto-for-political-campaigns) · [vs full-time vs agency](/insights/fractional-cto-vs-full-time-cto-vs-agency)
 
 ---
-**[TROY] placeholders on this page:** `[TROY: sourced market range for fractional CTO retainers and hourly rates? Do not publish a number without a source.]`, `[TROY: sourced figure?]`
+**[TROY] placeholders on this page:** none

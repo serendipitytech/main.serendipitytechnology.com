@@ -67,7 +67,7 @@ We'd rather show you than tell you. A few things that came out of this kind of w
 - A multi-store commerce platform was built from scratch and is still running. Read the [case study](/project.php?slug=custom-ecommerce-platform).
 - A client portal and project hub keeps a small team and its clients on the same page. See the [case study](/project.php?slug=client-portal-project-hub).
 
-Organizations we've worked with include Foundations to Freedom (some bits of work, not a flagship engagement), the Florida Data Director Council, [Island Breeze Creations](https://islandbreezecreations.com), [Ictus Limited](https://ictuslimited.com), [MyBandStuff](https://mybandstuff.com), [Deltona Strong](https://deltonastrong.org), and Naturally Simple Solutions, a local plant distributor. We keep political organizations and campaigns anonymous.
+Organizations we've worked with include Foundations to Freedom (some bits of work), the Florida Data Director Council, [Island Breeze Creations](https://islandbreezecreations.com), [Ictus Limited](https://ictuslimited.com), [MyBandStuff](https://mybandstuff.com), [Deltona Strong](https://deltonastrong.org), and Naturally Simple Solutions, a local plant distributor. We keep political organizations and campaigns anonymous.
 
 ## 7. About Troy
 

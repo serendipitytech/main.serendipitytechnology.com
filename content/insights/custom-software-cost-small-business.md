@@ -10,7 +10,7 @@
 
 ## The short answer
 
-Custom software can cost anywhere from a modest project fee for a simple internal tool to a major investment for a complex, multi-user platform. Published ranges vary widely and mostly come from agencies pricing at agency rates. [TROY: sourced market ranges for small, medium, and large custom builds? Do not publish numbers without a source.]
+Custom software can cost anywhere from a modest project fee for a simple internal tool to a major investment for a complex, multi-user platform. Published ranges vary widely and mostly come from agencies pricing at agency rates. Published 2026 benchmarks, widely cited from the GoodFirms survey, group custom builds into rough tiers: a small build or MVP with one core workflow, typically under about $30,000 over one to three months; a mid-size multi-feature business application, roughly $30,000 to $100,000 over three to six months; and large, heavily integrated or enterprise platforms from about $250,000 up. These are outside planning ranges, not quotes and not our prices.
 
 A range on its own isn't much use. What you need is to know what moves the price, so you can judge a quote. That's the rest of this guide. If you want a number for your project, [book a call](/book) and we'll scope it.
 
@@ -48,7 +48,7 @@ The build is not the whole bill. Plan for:
 - **Support.** Someone to call when it breaks at a bad time.
 - **Improvements.** Once people use it, they'll want changes. That's a good sign, and it needs a budget.
 
-A rough habit worth adopting: ask every vendor for the first-year total, not just the build price. [TROY: rule of thumb for annual maintenance as a share of build cost, if you want to state one?]
+A rough habit worth adopting: ask every vendor for the first-year total, not just the build price. A standard industry rule of thumb budgets annual maintenance at about 15 to 20 percent of the original build cost. Treat it as a starting point, not a promise: the first year often runs higher as real-world issues surface, and heavy integrations or compliance obligations push it up.
 
 ## How AI-directed delivery changes the math
 
@@ -92,4 +92,4 @@ Want a scoped quote? [Book a call](/book) and describe the problem. Or read abou
 **Related:** [Custom software development](/custom-software-development) · [Fractional CTO cost](/insights/fractional-cto-cost) · [Fractional CTO vs full-time vs agency](/insights/fractional-cto-vs-full-time-cto-vs-agency) · [Services](/services/)
 
 ---
-**[TROY] placeholders on this page:** `[TROY: sourced market ranges for small, medium, and large custom builds? Do not publish numbers without a source.]`, `[TROY: rule of thumb for annual maintenance as a share of build cost, if you want to state one?]`
+**[TROY] placeholders on this page:** none
