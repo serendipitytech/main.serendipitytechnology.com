@@ -185,7 +185,7 @@ include __DIR__ . '/partials/site-header.php';
         <tr>
           <td><strong>Retainer</strong></td>
           <td>Stable ongoing needs (~5+ hr/month)</td>
-          <td>Fixed monthly amount, typical 5-10 hr/month at +10% additional discount, billed in advance</td>
+          <td>Fixed monthly amount, typical 5-10 hr/month at a 10% retainer discount, billed in advance</td>
         </tr>
         <tr>
           <td><strong>Fixed-fee project</strong></td>
