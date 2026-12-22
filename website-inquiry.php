@@ -73,6 +73,7 @@ if (!RESEND_API_KEY) {
 $emailPayload = [
     'from' => 'Website Leads <contact@serendipitytechnology.com>',
     'to'   => [CONTACT_EMAIL],
+    'reply_to' => [$email], // replies go to the person who filled in the form
     'subject' => "New Website Inquiry: {$name}" . ($organization ? " ({$organization})" : ''),
     'text' => $body
 ];

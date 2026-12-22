@@ -98,6 +98,7 @@ if (!RESEND_API_KEY) {
 $emailPayload = [
     'from'    => 'Event Check-In Inquiries <contact@serendipitytechnology.com>',
     'to'      => ['info@serendipitytech.net'],
+    'reply_to' => [$email], // replies go to the person who filled in the form
     'subject' => "New Event Check-In Inquiry, {$event_name}",
     'text'    => $body,
 ];

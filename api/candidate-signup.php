@@ -129,6 +129,10 @@ if (RESEND_API_KEY) {
         'subject' => "New Candidate Signup, {$fields['campaign_name']}",
         'text'    => $body,
     ];
+    // Replies go to the candidate, not the send-only From address
+    if (!empty($fields['candidate_email']) && filter_var($fields['candidate_email'], FILTER_VALIDATE_EMAIL)) {
+        $emailPayload['reply_to'] = [$fields['candidate_email']];
+    }
 
     $ch = curl_init('https://api.resend.com/emails');
     curl_setopt_array($ch, [

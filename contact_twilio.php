@@ -52,7 +52,7 @@ function validateTurnstile($token) {
  * Send email via Resend API
  * Returns true on success, or error string on failure
  */
-function sendEmailViaResend($to, $fromEmail, $fromName, $subject, $body) {
+function sendEmailViaResend($to, $fromEmail, $fromName, $subject, $body, $replyTo = null) {
     if (!RESEND_API_KEY) {
         error_log('Resend API key not configured');
         return 'Resend API key not configured';
@@ -64,6 +64,10 @@ function sendEmailViaResend($to, $fromEmail, $fromName, $subject, $body) {
         'subject' => $subject,
         'text' => $body
     ];
+    // Replies go to the person who filled in the form, not the send-only From address
+    if ($replyTo && filter_var($replyTo, FILTER_VALIDATE_EMAIL)) {
+        $data['reply_to'] = [$replyTo];
+    }
 
     $ch = curl_init('https://api.resend.com/emails');
     curl_setopt_array($ch, [
@@ -198,7 +202,7 @@ if ($contact_method === 'email') {
 
     // Use verified root domain for Resend email delivery
     $fromEmail = 'contact@serendipitytechnology.com';
-    $result = sendEmailViaResend($to, $fromEmail, 'Serendipity Technology', $subject, $message);
+    $result = sendEmailViaResend($to, $fromEmail, 'Serendipity Technology', $subject, $message, $email);
     if ($result === true) {
         echo json_encode(['status' => 'ok', 'message' => 'Email sent successfully']);
     } else {

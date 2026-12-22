@@ -93,6 +93,7 @@ if (!RESEND_API_KEY) {
 $emailPayload = [
     'from'    => 'Membership Inquiries <contact@serendipitytechnology.com>',
     'to'      => ['info@serendipitytech.net'],
+    'reply_to' => [$email], // replies go to the person who filled in the form
     'subject' => "New Membership Inquiry, {$org_name}",
     'text'    => $body,
 ];
