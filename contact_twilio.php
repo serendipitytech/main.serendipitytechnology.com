@@ -12,6 +12,7 @@ error_reporting(E_ALL);
 header('Content-Type: application/json');
 
 require_once __DIR__ . '/config.php';
+require_once __DIR__ . '/form-source.php';
 require_once __DIR__ . '/data.php';
 require_once __DIR__ . '/vendor/twilio/sdk/src/Twilio/autoload.php';
 
@@ -202,7 +203,7 @@ if ($contact_method === 'email') {
 
     // Use verified root domain for Resend email delivery
     $fromEmail = 'contact@serendipitytechnology.com';
-    $result = sendEmailViaResend($to, $fromEmail, 'Serendipity Technology', $subject, $message, $email);
+    $result = sendEmailViaResend($to, $fromEmail, 'Serendipity Technology', $subject, form_source_line() . $message, $email);
     if ($result === true) {
         echo json_encode(['status' => 'ok', 'message' => 'Email sent successfully']);
     } else {

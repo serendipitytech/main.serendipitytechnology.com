@@ -10,6 +10,7 @@ error_reporting(E_ALL);
 header('Content-Type: application/json');
 
 require_once __DIR__ . '/config.php';
+require_once __DIR__ . '/form-source.php';
 require_once __DIR__ . '/vendor/twilio/sdk/src/Twilio/autoload.php';
 
 use Twilio\Rest\Client;
@@ -53,6 +54,7 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
 
 // Build email body
 $body  = "New website inquiry from {$source}\n\n";
+$body .= form_source_line();
 $body .= "Name: {$name}\n";
 if ($organization) $body .= "Business: {$organization}\n";
 $body .= "Email: {$email}\n";

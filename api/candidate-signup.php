@@ -11,6 +11,7 @@ ini_set('display_errors', 0);
 error_reporting(E_ALL);
 
 require_once __DIR__ . '/../config.php';
+require_once __DIR__ . '/../form-source.php';
 require_once __DIR__ . '/../vendor/twilio/sdk/src/Twilio/autoload.php';
 
 use Twilio\Rest\Client;
@@ -98,6 +99,7 @@ file_put_contents($filepath, json_encode($fields, JSON_PRETTY_PRINT | JSON_UNESC
 
 // Build email notification body
 $body  = "New candidate signup (Pass 1, awaiting Stripe)\n\n";
+$body .= form_source_line();
 $body .= "--- CANDIDATE ---\n";
 $body .= "Name:  {$fields['candidate_name']}\n";
 $body .= "Email: {$fields['candidate_email']}\n";
