@@ -128,6 +128,21 @@ $features_items = [
     'title' => 'Hosting, SSL, Security',
     'desc' => 'Fully managed hosting, automatic SSL renewal, daily backups, and server-level security monitoring. Nothing for you to maintain.',
   ],
+  [
+    'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/></svg>',
+    'title' => 'AI-Assisted Edits',
+    'desc'  => 'Included. AI helps draft your change, and we check it before it goes live.',
+  ],
+  [
+    'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/></svg>',
+    'title' => 'Client Portal',
+    'desc'  => 'Included. Send change requests and follow their status in your own portal.',
+  ],
+  [
+    'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>',
+    'title' => 'GA4 Analytics',
+    'desc'  => 'Included. Google Analytics (GA4) reporting, so you can see where visitors come from and which pages they read.',
+  ],
 ];
 include __DIR__ . '/partials/service-features.php';
 ?>
@@ -153,6 +168,9 @@ $pricing_tiers = [
       'Endorsements section',
       'Mobile-optimized design',
       'Hosting, SSL, daily backups, security monitoring',
+      'AI-assisted edits',
+      'Client portal',
+      'GA4 analytics reporting',
       'Monthly billing: cancel anytime',
     ],
     'featured' => true,

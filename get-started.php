@@ -1029,6 +1029,7 @@ include __DIR__ . '/partials/site-header.php';
                     <li>1 page</li>
                     <li>Domain and 1 mailbox</li>
                     <li>Campaign content updates, 2 business days</li>
+                    <li>AI-assisted edits, client portal, GA4 analytics</li>
                     <li>For campaigns ending within 12 months</li>
                 </ul>
             </div>
