@@ -11,12 +11,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Membership Software, No Per-Member Fee | Serendipity Technology</title>
-  <meta name="description" content="Membership software with no per-member fee, unlimited members, events, and admins at one flat monthly price. For clubs, nonprofits, and associations. $199 setup + $49/mo.">
+  <meta name="description" content="Membership software with no per-member fee, one flat price for up to 500 active members. For clubs, nonprofits, and associations. $40/month or $440/year.">
   <link rel="icon" href="/img/logos/serendipity_icon_150.png">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Membership Portal | $49/month, unlimited members">
-  <meta property="og:description" content="No per-member fees. Unlimited members, events, and admins. Designed for clubs, nonprofits, and associations.">
+  <meta property="og:title" content="Membership Portal | $40/month, no per-member fee">
+  <meta property="og:description" content="No per-member fees. One flat price for up to 500 active members. Designed for clubs, nonprofits, and associations.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://serendipitytechnology.com/services/membership">
   <meta property="og:image" content="https://serendipitytechnology.com/img/logos/serendipity_icon_500.png">
@@ -30,7 +30,7 @@
     "@type": "Service",
     "serviceType": "Membership management software",
     "name": "Membership Portal for Clubs & Nonprofits",
-    "description": "Member management with unlimited members, events, and admins at one flat monthly price. Designed for clubs, nonprofits, and associations, no per-member fees.",
+    "description": "Member management at one flat price for up to 500 active members, with no per-member fee. Designed for clubs, nonprofits, and associations, no per-member fees.",
     "provider": {
       "@type": "Organization",
       "name": "Serendipity Technology",
@@ -43,9 +43,9 @@
     ],
     "offers": {
       "@type": "Offer",
-      "price": "199",
+      "price": "40",
       "priceCurrency": "USD",
-      "description": "Membership portal setup, then flat monthly pricing with no per-member tax",
+      "description": "Membership Portal, $40 per month or $440 per year, no setup fee required",
       "url": "https://serendipitytechnology.com/services/membership"
     }
   }
@@ -128,8 +128,8 @@ include __DIR__ . '/../partials/site-header.php';
 $hero_bg_image       = 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=2000&q=70';
 $hero_eyebrow        = 'Membership Portal';
 $hero_title          = 'Member management without the per-member tax';
-$hero_lede           = 'Unlimited members, unlimited events, unlimited admins. One flat monthly price, designed for clubs, nonprofits, and associations.';
-$hero_accent_text    = 'Get Started, $199';
+$hero_lede           = 'Members, events and projects in one place. One flat price for up to 500 active members, designed for clubs, nonprofits, and associations.';
+$hero_accent_text    = 'Get Started';
 $hero_accent_href    = 'javascript:openMembershipContactModal()';
 $hero_cta_text       = 'See Pricing';
 $hero_cta_href       = '#pricing';
@@ -145,8 +145,8 @@ $features_subtitle = 'Every feature your members and administrators actually nee
 $features_items = [
   [
     'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
-    'title' => 'Unlimited Members',
-    'desc'  => 'Whether you have 50 members or 5,000, the price is the same. No per-seat tiers, no "call us for enterprise" pricing wall. Everyone in your roster is in.',
+    'title' => 'No Per-Member Fee',
+    'desc'  => 'The price is the same for 50 active members or 500. No per-seat tiers. Larger groups, talk to us.',
   ],
   [
     'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>',
@@ -176,12 +176,7 @@ $features_items = [
   [
     'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>',
     'title' => 'Transactional Email',
-    'desc'  => '1,000 transactional email sends per month included, for welcome messages, event reminders, and status notifications. Optional newsletter add-on for broadcast campaigns.',
-  ],
-  [
-    'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
-    'title' => 'Subdomain Included',
-    'desc'  => 'Your portal lives at yourorg.serendipitytechnology.com, ready to use from day one. Add a custom domain (yourorg.com/members) for $10/month if preferred.',
+    'desc'  => 'Transactional email is included, for welcome messages, event reminders, and status notifications. Optional newsletter add-on for broadcast campaigns.',
   ],
   [
     'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>',
@@ -200,16 +195,16 @@ include __DIR__ . '/partials/service-features.php';
 <?php
 /* ============ PRICING ============ */
 $pricing_title    = 'One plan. No per-member fees.';
-$pricing_subtitle = 'Everything included. Add newsletter capacity as your communications grow.';
+$pricing_subtitle = 'Everything included. Runs on Sabal, our membership platform, at the same price.';
 $pricing_tiers = [
   [
     'name'    => 'Membership Portal',
-    'tagline' => 'For clubs, nonprofits, and associations of any size',
-    'price'   => 49,
+    'tagline' => 'For clubs, nonprofits, and associations',
+    'price'   => 40,
     'period'  => '/month',
-    'setup'   => '$199 one-time setup',
+    'setup'   => 'Or $440 a year, one month free. No setup fee.',
     'features' => [
-      '<strong>Unlimited members</strong>, no per-seat fees',
+      '<strong>Up to 500 active members</strong>, no per-seat fees',
       '<strong>Unlimited admins</strong> and role assignments',
       '<strong>Unlimited events</strong> with RSVP tracking',
       'Volunteer hour tracking and reporting',
@@ -217,19 +212,17 @@ $pricing_tiers = [
       'Bulk import from CSV or Excel',
       'Member self-service profiles',
       'Magic link authentication (no passwords)',
-      '<strong>1,000 transactional email sends/month</strong>',
-      'Subdomain included (yourorg.serendipitytechnology.com)',
-      'Custom domain add-on: $10/month',
+      'Transactional email included',
       'Data export anytime (CSV)',
       'Month-to-month, cancel anytime',
     ],
     'featured' => true,
     'badge'    => 'All-Inclusive',
-    'cta_text' => 'Get Started, $199',
+    'cta_text' => 'Get Started',
     'cta_href' => 'javascript:openMembershipContactModal()',
   ],
 ];
-$pricing_footnote = 'The $199 setup fee covers configuration, data import, subdomain setup, and onboarding for your admin team. Pricing is month-to-month, no annual contract required. Custom domain mapping is $10/month in addition to the base plan.';
+$pricing_footnote = 'Self-service setup is free. Prefer a hand? Optional concierge setup is $250: we do the import and setup for you. Covers up to 500 active members, larger groups get a quote. Runs on <a href="https://getsabal.com">Sabal</a>.';
 include __DIR__ . '/partials/service-pricing.php';
 ?>
 
@@ -267,11 +260,11 @@ $faq_title = 'Common questions';
 $faq_items = [
   [
     'q' => 'We have 50 members. Does this make sense for us?',
-    'a' => 'Yes. At $49/month, this is $1/month per member for a 50-person organization, and it stays the same price if you grow to 500. Spreadsheets are free but cost you staff time. If you are spending more than an hour a month reconciling membership data, this pays for itself.',
+    'a' => 'Yes. At $40/month, this is 80 cents a month per member for a 50-person organization, and it stays the same price up to 500 active members. Spreadsheets are free but cost you staff time. If you are spending more than an hour a month reconciling membership data, this pays for itself.',
   ],
   [
     'q' => 'We have 5,000 members. Will it handle that?',
-    'a' => 'Yes. The platform is built on Supabase PostgreSQL, which handles millions of rows without breaking a sweat. Large organizations with complex data imports are exactly what the bulk import and reconciliation tools were built for.',
+    'a' => 'One subscription covers up to 500 active members. For larger groups, contact us and we will quote it.',
   ],
   [
     'q' => 'Can members log in themselves?',
@@ -283,11 +276,11 @@ $faq_items = [
   ],
   [
     'q' => 'What happens to our data if we leave?',
-    'a' => 'You can export your full member roster, event records, and payment history as CSV at any time, including on your way out. We do not lock you in. After you cancel, we retain your data for 30 days in case you reconsider, then purge it.',
+    'a' => 'You can export your member roster, event records, and payment history at any time, including on your way out. We do not lock you in.',
   ],
   [
     'q' => 'How is member data protected?',
-    'a' => 'Your data is stored in a dedicated Supabase project with row-level security, each organization can only access its own data. All connections are encrypted (HTTPS/TLS). Passwords are not stored (magic link auth only). We do not sell or share your member data with third parties.',
+    'a' => 'Each organization\'s data is private to that organization. Connections are encrypted (HTTPS/TLS), members sign in with an emailed link so there are no passwords to lose, and we do not sell or share your member data.',
   ],
   [
     'q' => 'Does this replace WildApricot or other membership platforms?',
@@ -303,7 +296,7 @@ $faq_items = [
   ],
   [
     'q' => 'What is the transactional email limit for?',
-    'a' => 'The 1,000/month included sends cover automated emails triggered by portal actions, welcome emails when someone joins, event reminders, password-less login links. If you want to send newsletters or broadcast emails to your member list, that requires the newsletter add-on, which is separate from transactional sends.',
+    'a' => 'Transactional email covers automated messages triggered by the portal, such as welcome emails, event reminders and sign-in links. Newsletters and broadcast emails to your member list use the newsletter add-on, which is separate.',
   ],
 ];
 include __DIR__ . '/partials/service-faq.php';
@@ -313,7 +306,7 @@ include __DIR__ . '/partials/service-faq.php';
 /* ============ CLOSING CTA ============ */
 $cta_title          = 'Stop managing members in spreadsheets';
 $cta_subtitle       = 'Tell us about your organization and we will get you set up within a week.';
-$cta_text           = 'Get Started, $199';
+$cta_text           = 'Get Started';
 $cta_href           = 'javascript:openMembershipContactModal()';
 $cta_secondary_text = 'Have Questions? Contact Us';
 $cta_secondary_href = 'javascript:openMembershipContactModal()';

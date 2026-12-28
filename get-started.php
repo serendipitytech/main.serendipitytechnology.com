@@ -977,7 +977,7 @@ include __DIR__ . '/partials/site-header.php';
     <div class="step-panel" id="step3">
         <div class="panel-header">
             <h2>Choose Your Plan</h2>
-            <p>All plans include hosting, SSL and backups. Month to month, or yearly with one month free.</p>
+            <p>All plans include hosting, SSL, daily backups and server-level security monitoring. Month to month, or yearly with one month free.</p>
         </div>
 
         <div class="plan-grid">
@@ -990,7 +990,7 @@ include __DIR__ . '/partials/site-header.php';
                 </div>
                 <ul class="plan-features">
                     <li>1 page</li>
-                    <li>Hosting, SSL, backups</li>
+                    <li>Hosting, SSL, daily backups</li>
                     <li>Changes $19 each</li>
                 </ul>
             </div>
@@ -1004,7 +1004,7 @@ include __DIR__ . '/partials/site-header.php';
                 </div>
                 <ul class="plan-features">
                     <li>Up to 5 pages</li>
-                    <li>Hosting, SSL, backups</li>
+                    <li>Hosting, SSL, daily backups</li>
                     <li>2 changes a month, then $10 each</li>
                     <li>2 email mailboxes</li>
                 </ul>

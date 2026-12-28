@@ -11,7 +11,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Small Business Website Packages | Serendipity Technology</title>
-  <meta name="description" content="Small business websites with hosting, SSL and backups. $20/month plus $99 setup, or $49/month plus $199 setup for up to 5 pages.">
+  <meta name="description" content="Small business websites with hosting, SSL and daily backups. $20/month plus $99 setup, or $49/month plus $199 setup for up to 5 pages.">
   <link rel="icon" href="/img/logos/serendipity_icon_150.png">
 
   <!-- Open Graph -->
@@ -88,8 +88,8 @@ $features_items = [
   ],
   [
     'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
-    'title' => 'Hosting, SSL and Backups',
-    'desc'  => 'Managed hosting with automatic SSL certificates and backups. Nothing for you to install or maintain.',
+    'title' => 'Hosting, SSL and Daily Backups',
+    'desc'  => 'Managed hosting with automatic SSL certificates, daily backups and server-level security monitoring. Nothing for you to install or maintain.',
   ],
   [
     'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>',
@@ -121,6 +121,21 @@ $features_items = [
     'title' => 'Real Human Support',
     'desc'  => 'We are a small team, and a person answers you.',
   ],
+  [
+    'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/></svg>',
+    'title' => 'AI-Assisted Edits Available',
+    'desc'  => 'AI helps draft your change, and we check it before it goes live.',
+  ],
+  [
+    'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/></svg>',
+    'title' => 'Client Portal Available',
+    'desc'  => 'We can set you up with a portal for sending change requests and following their status.',
+  ],
+  [
+    'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>',
+    'title' => 'GA4 Analytics Available',
+    'desc'  => 'Google Analytics (GA4) reporting, so you can see where visitors come from and which pages they read.',
+  ],
 ];
 include __DIR__ . '/partials/service-features.php';
 ?>
@@ -139,7 +154,8 @@ $pricing_tiers = [
     'features' => [
       '1-page website',
       'Hosting and SSL included',
-      'Backups',
+      'Daily backups',
+      'Server-level security monitoring',
       'Changes <strong>$19 each</strong>',
     ],
     'featured'  => false,
@@ -155,7 +171,8 @@ $pricing_tiers = [
     'features' => [
       'Up to 5 pages',
       'Hosting and SSL included',
-      'Backups',
+      'Daily backups',
+      'Server-level security monitoring',
       '<strong>2 changes a month</strong>, then $10 each',
       '<strong>2 email mailboxes</strong>',
     ],
@@ -165,7 +182,7 @@ $pricing_tiers = [
     'cta_href' => 'javascript:openBusinessContactModal()',
   ],
 ];
-$pricing_footnote = 'Yearly price is 11 months for 12 and does not include the one-time setup fee. Running a campaign that ends within 12 months? See <a href="/services/candidates">Campaign Sites</a>. Need more than 5 pages or something custom? <a href="javascript:openBusinessContactModal()">Ask us for a quote</a>.';
+$pricing_footnote = 'AI-assisted edits, a client portal and GA4 analytics reporting are available, ask us. Yearly price is 11 months for 12 and does not include the one-time setup fee. Running a campaign that ends within 12 months? See <a href="/services/candidates">Campaign Sites</a>. Need more than 5 pages or something custom? <a href="javascript:openBusinessContactModal()">Ask us for a quote</a>.';
 include __DIR__ . '/partials/service-pricing.php';
 ?>
 
@@ -183,7 +200,7 @@ $faq_items = [
   ],
   [
     'q' => 'How do I ask for a change?',
-    'a' => 'Send us a request describing what you want. We make the change and let you know when it is live.',
+    'a' => 'Send us a request describing what you want, or use the client portal if we have set one up for you. We make the change and let you know when it is live.',
   ],
   [
     'q' => 'Can I cancel anytime?',
