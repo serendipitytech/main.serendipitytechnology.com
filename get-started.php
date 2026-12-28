@@ -1103,7 +1103,7 @@ include __DIR__ . '/partials/site-header.php';
 
                 <div class="dns-instructions">
                     <h4>Step 3: You'll Hear From Us</h4>
-                    <p>A confirmation email is on its way to <strong id="confirmEmail">your email</strong> with all the details.</p>
+                    <p>We will follow up by email at <strong id="confirmEmail">your email</strong> with the details.</p>
                     <p style="margin-top:12px;">Questions? Reply to the email or call us at <strong>407-545-6070</strong>.</p>
                 </div>
             </div>
