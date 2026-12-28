@@ -111,7 +111,7 @@ include __DIR__ . '/partials/service-hero.php';
       [
         'icon'    => '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>',
         'name'    => 'Websites',
-        'tagline' => 'Websites we build, host and back up daily. Send a change request and we make it, with AI-assisted edits available.',
+        'tagline' => 'Websites we build, host and back up daily. Send a change request and we make it, with AI-assisted edits, a client portal and GA4 analytics included.',
         'price'   => 'From $20/mo + $99 setup',
         'href'    => '/services/business-sites',
       ],

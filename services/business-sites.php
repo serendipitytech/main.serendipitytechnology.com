@@ -123,18 +123,18 @@ $features_items = [
   ],
   [
     'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/></svg>',
-    'title' => 'AI-Assisted Edits Available',
-    'desc'  => 'AI helps draft your change, and we check it before it goes live.',
+    'title' => 'AI-Assisted Edits',
+    'desc'  => 'Included. AI helps draft your change, and we check it before it goes live.',
   ],
   [
     'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/></svg>',
-    'title' => 'Client Portal Available',
-    'desc'  => 'We can set you up with a portal for sending change requests and following their status.',
+    'title' => 'Client Portal',
+    'desc'  => 'Included. Send change requests and follow their status in your own portal.',
   ],
   [
     'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>',
-    'title' => 'GA4 Analytics Available',
-    'desc'  => 'Google Analytics (GA4) reporting, so you can see where visitors come from and which pages they read.',
+    'title' => 'GA4 Analytics',
+    'desc'  => 'Included. Google Analytics (GA4) reporting, so you can see where visitors come from and which pages they read.',
   ],
 ];
 include __DIR__ . '/partials/service-features.php';
@@ -156,6 +156,9 @@ $pricing_tiers = [
       'Hosting and SSL included',
       'Daily backups',
       'Server-level security monitoring',
+      'AI-assisted edits',
+      'Client portal',
+      'GA4 analytics reporting',
       'Changes <strong>$19 each</strong>',
     ],
     'featured'  => false,
@@ -173,6 +176,9 @@ $pricing_tiers = [
       'Hosting and SSL included',
       'Daily backups',
       'Server-level security monitoring',
+      'AI-assisted edits',
+      'Client portal',
+      'GA4 analytics reporting',
       '<strong>2 changes a month</strong>, then $10 each',
       '<strong>2 email mailboxes</strong>',
     ],
@@ -182,7 +188,7 @@ $pricing_tiers = [
     'cta_href' => 'javascript:openBusinessContactModal()',
   ],
 ];
-$pricing_footnote = 'AI-assisted edits, a client portal and GA4 analytics reporting are available, ask us. Yearly price is 11 months for 12 and does not include the one-time setup fee. Running a campaign that ends within 12 months? See <a href="/services/candidates">Campaign Sites</a>. Need more than 5 pages or something custom? <a href="javascript:openBusinessContactModal()">Ask us for a quote</a>.';
+$pricing_footnote = 'Yearly price is 11 months for 12 and does not include the one-time setup fee. Running a campaign that ends within 12 months? See <a href="/services/candidates">Campaign Sites</a>. Need more than 5 pages or something custom? <a href="javascript:openBusinessContactModal()">Ask us for a quote</a>.';
 include __DIR__ . '/partials/service-pricing.php';
 ?>
 
@@ -200,7 +206,7 @@ $faq_items = [
   ],
   [
     'q' => 'How do I ask for a change?',
-    'a' => 'Send us a request describing what you want, or use the client portal if we have set one up for you. We make the change and let you know when it is live.',
+    'a' => 'Send the request through your client portal, or email us. We make the change and let you know when it is live.',
   ],
   [
     'q' => 'Can I cancel anytime?',

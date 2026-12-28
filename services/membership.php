@@ -11,7 +11,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Membership Software, No Per-Member Fee | Serendipity Technology</title>
-  <meta name="description" content="Membership software with no per-member fee, one flat price for up to 500 active members. For clubs, nonprofits, and associations. $40/month or $440/year.">
+  <meta name="description" content="Membership software with no per-member fee, one flat price for up to 500 active members. For clubs, nonprofits, and associations. Free for 30 days, then $40/month or $440/year.">
   <link rel="icon" href="/img/logos/serendipity_icon_150.png">
 
   <!-- Open Graph -->
@@ -128,7 +128,7 @@ include __DIR__ . '/../partials/site-header.php';
 $hero_bg_image       = 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=2000&q=70';
 $hero_eyebrow        = 'Membership Portal';
 $hero_title          = 'Member management without the per-member tax';
-$hero_lede           = 'Members, events and projects in one place. One flat price for up to 500 active members, designed for clubs, nonprofits, and associations.';
+$hero_lede           = 'Members, events and projects in one place. One flat price for up to 500 active members, designed for clubs, nonprofits, and associations. Free for 30 days, no credit card.';
 $hero_accent_text    = 'Get Started';
 $hero_accent_href    = 'javascript:openMembershipContactModal()';
 $hero_cta_text       = 'See Pricing';
@@ -202,7 +202,7 @@ $pricing_tiers = [
     'tagline' => 'For clubs, nonprofits, and associations',
     'price'   => 40,
     'period'  => '/month',
-    'setup'   => 'Or $440 a year, one month free. No setup fee.',
+    'setup'   => 'Free for 30 days, no credit card. Or $440 a year, one month free. No setup fee.',
     'features' => [
       '<strong>Up to 500 active members</strong>, no per-seat fees',
       '<strong>Unlimited admins</strong> and role assignments',
@@ -214,7 +214,8 @@ $pricing_tiers = [
       'Magic link authentication (no passwords)',
       'Transactional email included',
       'Data export anytime (CSV)',
-      'Month-to-month, cancel anytime',
+      '30-day free trial, no credit card',
+      'Monthly billing: cancel anytime',
     ],
     'featured' => true,
     'badge'    => 'All-Inclusive',
@@ -222,7 +223,7 @@ $pricing_tiers = [
     'cta_href' => 'javascript:openMembershipContactModal()',
   ],
 ];
-$pricing_footnote = 'Self-service setup is free. Prefer a hand? Optional concierge setup is $250: we do the import and setup for you. Covers up to 500 active members, larger groups get a quote. Runs on <a href="https://getsabal.com">Sabal</a>.';
+$pricing_footnote = 'Free for 30 days with no credit card. If a trial ends without a plan, your workspace goes read-only: nothing is deleted and you can export it. Self-service setup is free. Prefer a hand? Optional concierge setup is $250: we do the import and setup for you. Covers up to 500 active members, larger groups get a quote. Runs on <a href="https://getsabal.com">Sabal</a>.';
 include __DIR__ . '/partials/service-pricing.php';
 ?>
 

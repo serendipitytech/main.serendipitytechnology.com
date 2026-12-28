@@ -12,15 +12,15 @@ include __DIR__ . '/partials/site-header.php';
 
   <?php include __DIR__ . '/partials/site-analytics.php'; // consent notice + GA4 ?>
 
-    <title>Get Started | Custom Software Project | Serendipity Technology</title>
-    <meta name="description" content="Start your custom software project with Serendipity Technology. Tell us what you need, workflow automation, data integration, or a custom app, and we'll scope it with you." />
+    <title>Get Started | Website Plans | Serendipity Technology</title>
+    <meta name="description" content="Order a website from Serendipity Technology. Pick a template, tell us about your site, and choose a plan from $20 a month plus setup." />
     <link rel="canonical" href="https://serendipitytechnology.com/get-started">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://serendipitytechnology.com/get-started" />
-    <meta property="og:title" content="Get Started | Custom Software Project | Serendipity Technology" />
-    <meta property="og:description" content="Tell us what you need and we'll scope your custom software project with you." />
+    <meta property="og:title" content="Get Started | Website Plans | Serendipity Technology" />
+    <meta property="og:description" content="Pick a template, tell us about your site, and choose a plan from $20 a month plus setup." />
     <meta property="og:image" content="https://serendipitytechnology.com/img/logos/serendipity_icon_500.png" />
     <meta property="og:site_name" content="Serendipity Technology" />
     <meta name="twitter:card" content="summary" />
@@ -826,8 +826,8 @@ include __DIR__ . '/partials/site-header.php';
 
 <!-- Page intro (SEO h1 + orientation) -->
 <div style="max-width:900px;margin:0 auto;padding:24px 24px 0;text-align:center;">
-    <h1 style="font-family:'Gill Sans','Gill Sans MT',sans-serif;font-size:clamp(1.6rem,4vw,2.2rem);color:#1F2937;margin:0 0 8px;">Get Started With Your Custom Software Project</h1>
-    <p style="color:#475569;font-size:1.05rem;margin:0 0 8px;">Pick a starting point, tell us what you need, and we'll scope it with you.</p>
+    <h1 style="font-family:'Gill Sans','Gill Sans MT',sans-serif;font-size:clamp(1.6rem,4vw,2.2rem);color:#1F2937;margin:0 0 8px;">Get Your Website Started</h1>
+    <p style="color:#475569;font-size:1.05rem;margin:0 0 8px;">Pick a template, tell us about your site, and choose a plan. Building something custom? <a href="/book" style="color:#1A7FAA;">Book a call</a> instead.</p>
 </div>
 
 <!-- Progress -->
@@ -980,42 +980,50 @@ include __DIR__ . '/partials/site-header.php';
             <p>All plans include hosting, SSL, daily backups and server-level security monitoring. Month to month, or yearly with one month free.</p>
         </div>
 
+        <fieldset style="border:0; display:flex; flex-wrap:wrap; gap:8px 24px; margin-bottom:24px; font-size:14px;">
+            <legend style="font-weight:600; margin-bottom:8px;">Billing</legend>
+            <label style="cursor:pointer;"><input type="radio" name="billingInterval" value="monthly" checked> Monthly</label>
+            <label style="cursor:pointer;"><input type="radio" name="billingInterval" value="annual"> Yearly (one month free)</label>
+        </fieldset>
+
         <div class="plan-grid">
             <div class="plan-card" data-plan="website" onclick="selectPlan('website')">
                 <div class="plan-name">Website</div>
                 <div class="plan-price">
-                    <div class="setup">$20/mo</div>
+                    <div class="setup" data-monthly="$20/mo" data-annual="$220/yr">$20/mo</div>
                     <div class="setup-label">plus $99 one-time setup</div>
-                    <div class="monthly">or $220 a year</div>
+                    <div class="monthly" data-monthly="or $220 a year" data-annual="or $20 a month">or $220 a year</div>
                 </div>
                 <ul class="plan-features">
                     <li>1 page</li>
                     <li>Hosting, SSL, daily backups</li>
                     <li>Changes $19 each</li>
+                    <li>AI-assisted edits, client portal, GA4 analytics</li>
                 </ul>
             </div>
 
             <div class="plan-card" data-plan="website_plus" onclick="selectPlan('website_plus')">
                 <div class="plan-name">Website Plus</div>
                 <div class="plan-price">
-                    <div class="setup">$49/mo</div>
+                    <div class="setup" data-monthly="$49/mo" data-annual="$539/yr">$49/mo</div>
                     <div class="setup-label">plus $199 one-time setup</div>
-                    <div class="monthly">or $539 a year</div>
+                    <div class="monthly" data-monthly="or $539 a year" data-annual="or $49 a month">or $539 a year</div>
                 </div>
                 <ul class="plan-features">
                     <li>Up to 5 pages</li>
                     <li>Hosting, SSL, daily backups</li>
                     <li>2 changes a month, then $10 each</li>
                     <li>2 email mailboxes</li>
+                    <li>AI-assisted edits, client portal, GA4 analytics</li>
                 </ul>
             </div>
 
             <div class="plan-card" data-plan="campaign_site" onclick="selectPlan('campaign_site')">
                 <div class="plan-name">Campaign Site</div>
                 <div class="plan-price">
-                    <div class="setup">$20/mo</div>
+                    <div class="setup" data-monthly="$20/mo" data-annual="$220/yr">$20/mo</div>
                     <div class="setup-label">plus $49 one-time setup</div>
-                    <div class="monthly">or $220 a year</div>
+                    <div class="monthly" data-monthly="or $220 a year" data-annual="or $20 a month">or $220 a year</div>
                 </div>
                 <ul class="plan-features">
                     <li>1 page</li>
@@ -1086,19 +1094,19 @@ include __DIR__ . '/partials/site-header.php';
             <div class="confirmation" id="confirmationContent">
                 <div class="check-circle">✓</div>
                 <h2>Welcome Aboard!</h2>
-                <p class="sub">Your site is being set up. Here's what happens next.</p>
+                <p class="sub">We have your order. Here's what happens next.</p>
 
                 <div class="dns-instructions">
-                    <h4>Step 1: Point Your Domain</h4>
-                    <p>Log in to your domain registrar and update your DNS records:</p>
-                    <code>Type: A    Host: @    Value: 168.231.71.143</code>
-                    <code>Type: CNAME    Host: www    Value: <span id="dnsDomain">yourdomain.com</span></code>
-                    <p>DNS changes typically take 15 minutes to 24 hours to propagate.</p>
+                    <h4>Step 1: We Build Your Site</h4>
+                    <p>Our team will customize your selected template with your branding. We'll send you a preview link to review before we go live.</p>
                 </div>
 
                 <div class="dns-instructions">
-                    <h4>Step 2: We Build Your Site</h4>
-                    <p>Our team will customize your selected template with your branding. You'll receive a preview link within <strong>2-3 business days</strong> to review before we go live.</p>
+                    <h4>Step 2: Point Your Domain, When We Say So</h4>
+                    <p>Nothing to change yet. Once you approve your preview, we will ask you to update these records at your domain registrar:</p>
+                    <code>Type: A    Host: @    Value: 168.231.71.143</code>
+                    <code>Type: CNAME    Host: www    Value: <span id="dnsDomain">yourdomain.com</span></code>
+                    <p>DNS changes typically take 15 minutes to 24 hours to propagate.</p>
                 </div>
 
                 <div class="dns-instructions">
@@ -1111,7 +1119,7 @@ include __DIR__ . '/partials/site-header.php';
             <!-- Loading state -->
             <div class="confirmation" id="loadingContent" style="display:none;">
                 <div style="font-size:48px; margin-bottom:24px;">🚀</div>
-                <h2>Setting Up Your Site...</h2>
+                <h2>Sending Your Order...</h2>
                 <p class="sub">This will only take a moment.</p>
                 <div class="spinner" style="margin: 24px auto;"></div>
             </div>
@@ -1215,6 +1223,7 @@ let formState = {
     projectDesc: '',
     mailingList: false,
     plan: null,
+    billingInterval: 'monthly',
     termsAgree: false
 };
 
@@ -1337,10 +1346,18 @@ function updateSummary() {
     document.getElementById('summaryTheme').textContent = formState.themeName || '-';
     document.getElementById('summaryClient').textContent = formState.clientName || '-';
     document.getElementById('summaryDomain').textContent = formState.domainName || '-';
-    document.getElementById('summaryPlan').textContent = plan ? plan.name + ' ($' + plan.monthly + '/mo)' : '-';
+    document.getElementById('summaryPlan').textContent = plan ? plan.name + (formState.billingInterval === 'annual' ? ' ($' + plan.monthly * 11 + '/yr)' : ' ($' + plan.monthly + '/mo)') : '-';
     document.getElementById('summaryMailing').textContent = formState.mailingList ? 'Yes' : 'No';
     document.getElementById('summaryTotal').textContent = plan ? '$' + plan.setup : '-';
 }
+
+document.querySelectorAll('input[name="billingInterval"]').forEach(function(radio) {
+    radio.addEventListener('change', function() {
+        formState.billingInterval = this.value;
+        document.querySelectorAll('.plan-price [data-annual]').forEach(el => { el.textContent = el.dataset[formState.billingInterval]; });
+        if (formState.plan) updateSummary();
+    });
+});
 
 function checkSubmitReady() {
     const ready = formState.plan && formState.termsAgree;
@@ -1462,6 +1479,7 @@ async function submitOrder() {
         planName:            plan.name,
         setupFee:            plan.setup,
         monthlyFee:          plan.monthly,
+        billingInterval:     formState.billingInterval,
         submittedAt:         new Date().toISOString()
     };
 

@@ -135,7 +135,7 @@ include __DIR__ . '/partials/service-features.php';
 <?php
 /* ============ PRICING ============ */
 $pricing_title = 'Simple, predictable pricing';
-$pricing_subtitle = 'No multi-year contracts. No qualifying-stage rate hikes. Cancel anytime, like when we help you win your primary so you can turn your focus to serving your constituents.';
+$pricing_subtitle = 'No multi-year contracts. No qualifying-stage rate hikes. On monthly billing you can cancel anytime, like when we help you win your primary so you can turn your focus to serving your constituents.';
 $pricing_tiers = [
   [
     'name' => 'Campaign Site',
@@ -153,7 +153,7 @@ $pricing_tiers = [
       'Endorsements section',
       'Mobile-optimized design',
       'Hosting, SSL, daily backups, security monitoring',
-      'Month-to-month, cancel anytime',
+      'Monthly billing: cancel anytime',
     ],
     'featured' => true,
     'badge' => 'All-In-One',
@@ -190,11 +190,11 @@ $faq_title = 'Common questions';
 $faq_items = [
   [
     'q' => 'How quickly can my site go live?',
-    'a' => 'Most campaign sites launch within 5 business days of signup. We collect your content, design, and donation link, then build and deploy. If you need faster turnaround for a primary or filing deadline, let us know during signup and we will rush.',
+    'a' => 'Timing depends on how quickly we get your materials, and we confirm a date with you after signup. We collect your content, design, and donation link, then build and deploy. If you have a primary or filing deadline, tell us during signup.',
   ],
   [
     'q' => 'What happens if my race ends early, primary loss, withdrew, or election over?',
-    'a' => 'Just cancel. There is no contract, no early-termination fee. Your last billed month is the last month. We will keep your site live through the end of the billing period, then archive your content. If you want a final snapshot or an offline copy, just ask.',
+    'a' => 'On monthly billing, just cancel. There is no early-termination fee, your site stays live through the end of the billing period, and then we archive your content. Yearly billing is paid up front for 12 months, so if your race might end sooner, choose monthly. Want a final snapshot or an offline copy? Just ask.',
   ],
   [
     'q' => 'Can I keep the site running after the election?',
