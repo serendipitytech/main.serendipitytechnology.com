@@ -122,7 +122,7 @@ $error = trim($_GET['error'] ?? '');
       margin-bottom: 5px;
     }
     .signup-field label .req {
-      color: var(--svc-accent);
+      color: #9a4d0b;
       margin-left: 2px;
     }
     .signup-field label .opt {
@@ -186,7 +186,7 @@ $error = trim($_GET['error'] ?? '');
       font-size: 16px;
       font-weight: 700;
       background: var(--svc-accent);
-      color: #fff;
+      color: #1F2937;
       border: none;
       border-radius: var(--svc-radius-sm);
       cursor: pointer;
@@ -199,9 +199,13 @@ $error = trim($_GET['error'] ?? '');
     .signup-notice {
       margin-top: 12px;
       font-size: 12px;
-      color: var(--svc-text-subtle);
+      color: var(--svc-text-muted);
       text-align: center;
     }
+
+    .signup-input[aria-invalid="true"] { border-color: #b91c1c; }
+    .field-msg { display: block; margin-top: 4px; font-size: 13px; color: #b91c1c; }
+    .signup-submit:focus-visible, .signup-check input:focus-visible { outline: 3px solid #1A7FAA; outline-offset: 2px; }
 
     .error-banner {
       background: #fef2f2;
@@ -247,16 +251,12 @@ include __DIR__ . '/../../partials/site-header.php';
     <div class="signup-card">
       <div class="signup-card-header">
         <h1>Campaign Signup Form</h1>
-        <p>All fields marked <span style="color:var(--svc-accent);">*</span> are required. Everything else helps us get your site right the first time.</p>
+        <p>All fields marked <span style="color:#9a4d0b;">*</span> are required. Everything else helps us get your site right the first time.</p>
       </div>
 
-      <form class="signup-form" method="POST" action="/api/candidate-signup.php" novalidate>
+      <form class="signup-form" method="POST" action="/api/candidate-signup.php" id="signupForm">
 
-        <?php if ($error): ?>
-        <div class="error-banner">
-          <?= htmlspecialchars($error) ?>
-        </div>
-        <?php endif; ?>
+        <div class="error-banner" id="errorBanner" role="alert" tabindex="-1"<?= $error ? '' : ' hidden' ?>><?= htmlspecialchars($error) ?></div>
 
         <!-- Section 1: Candidate Info -->
         <div class="signup-section">
@@ -399,12 +399,81 @@ include __DIR__ . '/../../partials/site-header.php';
     </div>
 
     <p style="text-align:center; margin-top:16px; font-size:13px; color:var(--svc-text-muted);">
-      Questions? <a href="mailto:info@serendipitytech.net" style="color:#1A7FAA;">info@serendipitytech.net</a>
+      Questions? <a href="mailto:info@serendipitytech.net" style="color:#176E96;">info@serendipitytech.net</a>
       &nbsp;&middot;&nbsp;
       <a href="/services/candidates" style="color:var(--svc-text-muted);">Back to Campaign Site</a>
     </p>
   </div>
 </section>
+
+<script>
+// Check fields in the page, and keep what was typed if the server sends the visitor back.
+(function () {
+  var form = document.getElementById('signupForm');
+  var banner = document.getElementById('errorBanner');
+  var KEY = 'campaignSignup';
+  var fields = Array.prototype.slice.call(form.querySelectorAll('input[name], select[name]'));
+  form.noValidate = true;
+
+  if (new URLSearchParams(location.search).has('error')) {
+    var saved = {};
+    try { saved = JSON.parse(sessionStorage.getItem(KEY)) || {}; } catch (e) {}
+    fields.forEach(function (f) {
+      if (!(f.name in saved)) return;
+      if (f.type === 'checkbox') f.checked = saved[f.name]; else f.value = saved[f.name];
+    });
+    banner.focus();
+  }
+
+  function message(f) {
+    var v = f.value.trim();
+    if (f.required && (f.type === 'checkbox' ? !f.checked : !v)) return f.type === 'checkbox' ? 'Please check this box to continue.' : 'This field is required.';
+    if (f.type === 'email' && v && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return 'Enter an email address like name@example.com.';
+    if (!f.validity.valid) return f.type === 'url' ? 'Enter a full link, starting with https://' : 'Check this value.';
+    return '';
+  }
+
+  function mark(f) {
+    var text = message(f);
+    var id = f.name + '_msg';
+    var el = document.getElementById(id);
+    if (!text) {
+      if (el) el.remove();
+      f.removeAttribute('aria-invalid');
+      f.removeAttribute('aria-describedby');
+      return true;
+    }
+    if (!el) {
+      el = document.createElement('span');
+      el.id = id;
+      el.className = 'field-msg';
+      (f.type === 'checkbox' ? f.closest('label').lastElementChild : f.parentNode).appendChild(el);
+    }
+    el.textContent = text;
+    f.setAttribute('aria-invalid', 'true');
+    f.setAttribute('aria-describedby', id);
+    return false;
+  }
+
+  fields.forEach(function (f) {
+    f.addEventListener('change', function () { if (f.hasAttribute('aria-invalid')) mark(f); });
+  });
+
+  form.addEventListener('submit', function (event) {
+    var bad = fields.filter(function (f) { return !mark(f); });
+    if (bad.length) {
+      event.preventDefault();
+      banner.textContent = bad.length === 1 ? 'One item needs attention below.' : bad.length + ' items need attention below.';
+      banner.hidden = false;
+      bad[0].focus();
+      return;
+    }
+    var data = {};
+    fields.forEach(function (f) { data[f.name] = f.type === 'checkbox' ? f.checked : f.value; });
+    try { sessionStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+  });
+})();
+</script>
 
 <?php include __DIR__ . '/../../partials/site-footer.php'; ?>
 <?php include __DIR__ . '/../../partials/site-contact-modal.php'; ?>

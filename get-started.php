@@ -33,7 +33,7 @@ include __DIR__ . '/partials/site-header.php';
             --accent-dark: #E89B4E;
             --charcoal: #1F2937;
             --slate: #475569;
-            --gray: #94A3B8;
+            --gray: #64748B;
             --light: #E5E7EB;
             --lighter: #F3F4F6;
             --white: #FFFFFF;
@@ -93,7 +93,7 @@ include __DIR__ . '/partials/site-header.php';
             height: 32px;
             border-radius: 50%;
             background: var(--light);
-            color: var(--gray);
+            color: var(--slate);
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -103,21 +103,21 @@ include __DIR__ . '/partials/site-header.php';
             transition: all 0.2s ease;
         }
         .progress-step.active .step-number {
-            background: #1A7FAA;
+            background: #176E96;
             color: var(--white);
         }
         .progress-step.completed .step-number {
-            background: var(--success);
+            background: #047857;
             color: var(--white);
         }
         .step-label {
             font-size: 12px;
             font-weight: 500;
-            color: var(--gray);
+            color: var(--slate);
             transition: color 0.2s ease;
         }
         .progress-step.active .step-label { color: var(--charcoal); }
-        .progress-step.completed .step-label { color: var(--success); }
+        .progress-step.completed .step-label { color: #047857; }
 
         /* Main Content */
         .main {
@@ -231,8 +231,8 @@ include __DIR__ . '/partials/site-header.php';
             color: var(--primary-dark);
             margin-bottom: 10px;
         }
-        .template-category.business { background: rgba(247,176,106,0.15); color: var(--accent-dark); }
-        .template-category.campaign { background: rgba(16,185,129,0.1); color: #059669; }
+        .template-category.business { background: rgba(247,176,106,0.15); color: #9a4d0b; }
+        .template-category.campaign { background: rgba(16,185,129,0.1); color: #047857; }
         .template-category.nonprofit { background: rgba(79,196,240,0.1); color: var(--primary-dark); }
 
         /* Theme selector */
@@ -243,6 +243,8 @@ include __DIR__ . '/partials/site-header.php';
             flex-wrap: wrap;
         }
         .theme-dot-pair {
+            background: none;
+            font-family: inherit;
             display: flex;
             align-items: center;
             gap: 2px;
@@ -359,7 +361,7 @@ include __DIR__ . '/partials/site-header.php';
             margin-bottom: 6px;
             color: var(--charcoal);
         }
-        .form-group label .required { color: var(--accent); }
+        .form-group label .required { color: #9a4d0b; }
         .form-group input[type="text"],
         .form-group input[type="email"],
         .form-group input[type="tel"],
@@ -395,7 +397,7 @@ include __DIR__ . '/partials/site-header.php';
         }
         .form-group .field-error {
             font-size: 12px;
-            color: var(--error);
+            color: #B91C1C;
             margin-top: 4px;
             display: none;
         }
@@ -457,12 +459,20 @@ include __DIR__ . '/partials/site-header.php';
             transition: border-color 0.15s ease, background 0.15s ease;
         }
         .file-upload:hover { border-color: var(--primary); background: var(--primary-light); }
-        .file-upload input { display: none; }
+        .file-upload input { position: absolute; opacity: 0; width: 1px; height: 1px; }
         .file-upload .upload-text {
             font-size: 13px;
             color: var(--slate);
         }
         .file-upload .upload-text strong { color: #1A7FAA; }
+
+        /* Keyboard selection */
+        .card-pick { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+        .card-pick input { width: 18px; height: 18px; flex-shrink: 0; accent-color: #1A7FAA; cursor: pointer; }
+        .template-card:focus-within, .plan-card:focus-within, .alt-option:focus-within,
+        .file-upload:focus-within { outline: 3px solid #1A7FAA; outline-offset: 2px; }
+        button:focus-visible, input[type="checkbox"]:focus-visible { outline: 3px solid #1A7FAA; outline-offset: 2px; }
+        .step-panel h2:focus { outline: none; }
 
         /* Plan Cards */
         .plan-grid {
@@ -640,7 +650,7 @@ include __DIR__ . '/partials/site-header.php';
             width: 80px;
             height: 80px;
             border-radius: 50%;
-            background: var(--success);
+            background: #047857;
             color: var(--white);
             display: inline-flex;
             align-items: center;
@@ -877,14 +887,14 @@ include __DIR__ . '/partials/site-header.php';
             <div class="alt-option" data-template-id="envato" onclick="selectAltOption(this, 'envato')">
                 <span class="alt-option-icon">🛒</span>
                 <div>
-                    <h4>Browse Envato Elements</h4>
+                    <h4><label class="card-pick"><input type="radio" name="templatePick" value="envato" onchange="selectAltOption(this.closest('.alt-option'), 'envato')"> Browse Envato Elements</label></h4>
                     <p>Explore thousands of premium templates</p>
                 </div>
             </div>
             <div class="alt-option" data-template-id="custom" onclick="selectAltOption(this, 'custom')">
                 <span class="alt-option-icon">📁</span>
                 <div>
-                    <h4>I Have My Own Template</h4>
+                    <h4><label class="card-pick"><input type="radio" name="templatePick" value="custom" onchange="selectAltOption(this.closest('.alt-option'), 'custom')"> I Have My Own Template</label></h4>
                     <p>Bring your own HTML/CSS template</p>
                 </div>
             </div>
@@ -906,12 +916,12 @@ include __DIR__ . '/partials/site-header.php';
         <div class="card">
             <div class="form-row">
                 <div class="form-group">
-                    <label>Business or Name <span class="required">*</span></label>
+                    <label for="clientName">Business or Name <span class="required">*</span></label>
                     <input type="text" id="clientName" placeholder="e.g., Smith Consulting" required>
                     <div class="field-error">Please enter a name</div>
                 </div>
                 <div class="form-group">
-                    <label>Contact Email <span class="required">*</span></label>
+                    <label for="contactEmail">Contact Email <span class="required">*</span></label>
                     <input type="email" id="contactEmail" placeholder="you@example.com" required>
                     <div class="field-error">Please enter a valid email</div>
                 </div>
@@ -919,19 +929,19 @@ include __DIR__ . '/partials/site-header.php';
 
             <div class="form-row">
                 <div class="form-group">
-                    <label>Domain Name <span class="required">*</span></label>
+                    <label for="domainName">Domain Name <span class="required">*</span></label>
                     <input type="text" id="domainName" placeholder="e.g., smithconsulting.com">
                     <div class="helper">Already have a domain? Enter it here. Need one? We'll help you get set up.</div>
                     <div class="field-error">Please enter a domain name</div>
                 </div>
                 <div class="form-group">
-                    <label>Phone Number</label>
+                    <label for="phoneNumber">Phone Number</label>
                     <input type="tel" id="phoneNumber" placeholder="(407) 555-0100">
                 </div>
             </div>
 
             <div class="form-group">
-                <label>Logo</label>
+                <label for="logoFile">Logo</label>
                 <div class="file-upload" onclick="document.getElementById('logoFile').click()">
                     <input type="file" id="logoFile" accept="image/*">
                     <div class="upload-text" id="logoText">
@@ -943,7 +953,7 @@ include __DIR__ . '/partials/site-header.php';
 
             <div class="form-row">
                 <div class="form-group">
-                    <label>Preferred Color</label>
+                    <label for="primaryColor">Preferred Color</label>
                     <div class="color-input-wrap">
                         <input type="color" id="primaryColor" value="#4FC4F0">
                         <span class="color-hex" id="colorHex">#4FC4F0</span>
@@ -954,14 +964,14 @@ include __DIR__ . '/partials/site-header.php';
             </div>
 
             <div class="form-group">
-                <label>Tell us about your project</label>
+                <label for="projectDesc">Tell us about your project</label>
                 <textarea id="projectDesc" placeholder="What does your business do? Any specific features or pages you need? Anything you'd like us to know..."></textarea>
             </div>
 
-            <div class="checkbox-group" onclick="toggleCheckbox('mailingList')">
-                <input type="checkbox" id="mailingList">
+            <div class="checkbox-group" onclick="if (event.target.type !== 'checkbox') toggleCheckbox('mailingList')">
+                <input type="checkbox" id="mailingList" aria-labelledby="mailingListTitle">
                 <div class="cb-content">
-                    <h4>Add Email Newsletter</h4>
+                    <h4 id="mailingListTitle">Add Email Newsletter</h4>
                     <p>Collect subscribers and send email campaigns. We handle the setup and deliverability. Optional add-on from $15/mo, billed separately.</p>
                 </div>
             </div>
@@ -988,8 +998,8 @@ include __DIR__ . '/partials/site-header.php';
 
         <div class="plan-grid">
             <div class="plan-card" data-plan="website" onclick="selectPlan('website')">
-                <div class="plan-name">Website</div>
-                <div class="plan-price">
+                <div class="plan-name"><label class="card-pick"><input type="radio" name="plan" value="website" onchange="selectPlan('website')" aria-describedby="price-website"> Website</label></div>
+                <div class="plan-price" id="price-website">
                     <div class="setup" data-monthly="$20/mo" data-annual="$220/yr">$20/mo</div>
                     <div class="setup-label">plus $99 one-time setup</div>
                     <div class="monthly" data-monthly="or $220 a year" data-annual="or $20 a month">or $220 a year</div>
@@ -1003,8 +1013,8 @@ include __DIR__ . '/partials/site-header.php';
             </div>
 
             <div class="plan-card" data-plan="website_plus" onclick="selectPlan('website_plus')">
-                <div class="plan-name">Website Plus</div>
-                <div class="plan-price">
+                <div class="plan-name"><label class="card-pick"><input type="radio" name="plan" value="website_plus" onchange="selectPlan('website_plus')" aria-describedby="price-website_plus"> Website Plus</label></div>
+                <div class="plan-price" id="price-website_plus">
                     <div class="setup" data-monthly="$49/mo" data-annual="$539/yr">$49/mo</div>
                     <div class="setup-label">plus $199 one-time setup</div>
                     <div class="monthly" data-monthly="or $539 a year" data-annual="or $49 a month">or $539 a year</div>
@@ -1019,8 +1029,8 @@ include __DIR__ . '/partials/site-header.php';
             </div>
 
             <div class="plan-card" data-plan="campaign_site" onclick="selectPlan('campaign_site')">
-                <div class="plan-name">Campaign Site</div>
-                <div class="plan-price">
+                <div class="plan-name"><label class="card-pick"><input type="radio" name="plan" value="campaign_site" onchange="selectPlan('campaign_site')" aria-describedby="price-campaign_site"> Campaign Site</label></div>
+                <div class="plan-price" id="price-campaign_site">
                     <div class="setup" data-monthly="$20/mo" data-annual="$220/yr">$20/mo</div>
                     <div class="setup-label">plus $49 one-time setup</div>
                     <div class="monthly" data-monthly="or $220 a year" data-annual="or $20 a month">or $220 a year</div>
@@ -1072,10 +1082,10 @@ include __DIR__ . '/partials/site-header.php';
                 Nothing is charged today. We arrange the setup fee and hosting billing with you. Need more than these plans cover? We will quote it.
             </p>
 
-            <div class="checkbox-group" onclick="toggleCheckbox('termsAgree')" style="margin-top:20px; margin-bottom:0;">
-                <input type="checkbox" id="termsAgree" onclick="event.stopPropagation(); formState.termsAgree = this.checked; checkSubmitReady();">
+            <div class="checkbox-group" onclick="if (event.target.type !== 'checkbox') toggleCheckbox('termsAgree')" style="margin-top:20px; margin-bottom:0;">
+                <input type="checkbox" id="termsAgree" aria-labelledby="termsTitle" onclick="event.stopPropagation(); formState.termsAgree = this.checked; checkSubmitReady();">
                 <div class="cb-content">
-                    <h4>I agree to the terms of service</h4>
+                    <h4 id="termsTitle">I agree to the terms of service</h4>
                     <p>By proceeding, you agree to Serendipity Technology's service agreement and hosting terms.</p>
                 </div>
             </div>
@@ -1241,6 +1251,8 @@ function renderTemplates(filter) {
     const grid = document.getElementById('templateGrid');
     const filtered = (filter === 'all' || !filter) ? TEMPLATES : TEMPLATES.filter(t => t.category === filter);
 
+    const focusKey = grid.contains(document.activeElement) ? document.activeElement.dataset.focusKey : null;
+
     grid.innerHTML = filtered.map(function(t) {
         const selectedTheme = (formState.template === t.id && formState.theme)
             ? t.themes.find(th => th.id === formState.theme)
@@ -1249,13 +1261,13 @@ function renderTemplates(filter) {
 
         const themeDots = t.themes.map(function(th) {
             const isSelected = formState.template === t.id && formState.theme === th.id;
-            return '<div class="theme-dot-pair' + (isSelected ? ' selected' : '') + '" '
+            return '<button type="button" aria-pressed="' + isSelected + '" data-focus-key="' + th.id + '" class="theme-dot-pair' + (isSelected ? ' selected' : '') + '" '
                 + 'onclick="event.stopPropagation(); selectTheme(\'' + t.id + '\', \'' + th.id + '\')" '
                 + 'title="' + th.name + '">'
                 + '<div class="theme-dot" style="background:' + th.primary + ';"></div>'
                 + '<div class="theme-dot" style="background:' + th.accent + ';"></div>'
                 + '<span class="theme-dot-label">' + th.name + '</span>'
-                + '</div>';
+                + '</button>';
         }).join('');
 
         return '<div class="template-card' + (formState.template === t.id ? ' selected' : '') + '" '
@@ -1263,12 +1275,15 @@ function renderTemplates(filter) {
             + '<div class="template-swatch" style="background:' + swatchColor + ';"></div>'
             + '<div class="template-info">'
             + '<span class="template-category ' + t.category + '">' + t.category + '</span>'
-            + '<h4>' + t.name + '</h4>'
+            + '<h4><label class="card-pick"><input type="radio" name="templatePick" value="' + t.id + '" data-focus-key="' + t.id + '"'
+            + (formState.template === t.id ? ' checked' : '') + ' onclick="event.stopPropagation()" onchange="selectTemplate(\'' + t.id + '\')"> ' + t.name + '</label></h4>'
             + '<p>' + t.description + '</p>'
             + '<div class="theme-selector">' + themeDots + '</div>'
-            + (t.previewUrl ? '<div class="template-actions"><button class="btn-preview" onclick="event.stopPropagation(); openPreview(\'' + t.id + '\')">Live Preview</button></div>' : '')
+            + (t.previewUrl ? '<div class="template-actions"><button type="button" class="btn-preview" data-focus-key="preview-' + t.id + '" onclick="event.stopPropagation(); openPreview(\'' + t.id + '\')">Live Preview</button></div>' : '')
             + '</div></div>';
     }).join('');
+
+    if (focusKey) grid.querySelector('[data-focus-key="' + focusKey + '"]')?.focus();
 }
 
 function selectTemplate(id) {
@@ -1299,10 +1314,7 @@ function selectTheme(templateId, themeId) {
     if (!theme) return;
     formState.theme = themeId;
     formState.themeName = theme.name;
-    if (formState.template === templateId) {
-        // re-render to update swatch and selected state
-        renderTemplates(document.querySelector('.filter-btn.active').dataset.filter);
-    }
+    selectTemplate(templateId);
 }
 
 function selectAltOption(el, type) {
@@ -1313,6 +1325,7 @@ function selectAltOption(el, type) {
     document.querySelectorAll('.template-card').forEach(c => c.classList.remove('selected'));
     document.querySelectorAll('.alt-option').forEach(c => c.classList.remove('selected'));
     el.classList.add('selected');
+    el.querySelector('input[name="templatePick"]').checked = true;
     document.getElementById('step1Next').disabled = false;
 }
 
@@ -1328,6 +1341,7 @@ document.querySelectorAll('.filter-btn').forEach(btn => {
 // ===================== Plans =====================
 function selectPlan(planId) {
     formState.plan = planId;
+    document.querySelector('input[name="plan"][value="' + planId + '"]').checked = true;
     document.querySelectorAll('.plan-card').forEach(c => {
         c.classList.toggle('selected', c.dataset.plan === planId);
     });
@@ -1411,6 +1425,7 @@ function validateStep2() {
             el.classList.remove('invalid');
         }
     });
+    if (!valid) document.querySelector('#step2 input.invalid').focus();
     return valid;
 }
 
@@ -1426,6 +1441,8 @@ function goToStep(step) {
         if (i + 1 < step)  s.classList.add('completed');
     });
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    const heading = document.querySelector('#step' + step + ' h2');
+    if (heading && heading.offsetParent) { heading.tabIndex = -1; heading.focus({ preventScroll: true }); }
 }
 
 function nextStep() {

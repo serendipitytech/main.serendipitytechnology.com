@@ -262,14 +262,14 @@
 
 .svc-btn-accent {
   background: var(--svc-accent);
-  color: #fff;
+  color: #1F2937;
   border-color: var(--svc-accent);
 }
 
 .svc-btn-accent:hover {
   background: var(--svc-accent-hover);
   border-color: var(--svc-accent-hover);
-  color: #fff;
+  color: #1F2937;
 }
 
 .svc-btn-secondary {
@@ -334,7 +334,7 @@
   top: -12px;
   left: 24px;
   background: var(--svc-accent);
-  color: #fff;
+  color: #1F2937;
   font-size: 11px;
   font-weight: 600;
   text-transform: uppercase;
@@ -555,7 +555,7 @@
 /* ============ FINE PRINT ============ */
 .svc-fineprint {
   font-size: 12px;
-  color: var(--svc-text-subtle);
+  color: var(--svc-text-muted);
   margin-top: 24px;
   line-height: 1.5;
   max-width: 720px;

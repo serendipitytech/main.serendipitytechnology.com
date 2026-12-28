@@ -134,7 +134,7 @@ include __DIR__ . '/../../partials/site-header.php';
           <li>We review your submission and check your domain options.</li>
           <li>We email you to confirm availability and answer any questions.</li>
           <li>We arrange the $49 setup payment with you.</li>
-          <li>We build and launch your campaign site within 5 business days.</li>
+          <li>We build your campaign site and send you a preview before launch.</li>
         </ol>
       </div>
 
@@ -154,6 +154,7 @@ include __DIR__ . '/../../partials/site-header.php';
   </div>
 </div>
 
+<script>try { sessionStorage.removeItem('campaignSignup'); } catch (e) {}</script>
 <?php include __DIR__ . '/../../partials/site-footer.php'; ?>
 <?php include __DIR__ . '/../../partials/site-contact-modal.php'; ?>
 

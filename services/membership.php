@@ -250,7 +250,7 @@ include __DIR__ . '/partials/service-pricing.php';
           <p class="newsletter-card-volume">30,000 sends/month</p>
         </div>
       </div>
-      <p style="font-size:12px; color:var(--svc-text-subtle); text-align:center; margin-top:16px;">Newsletter add-ons require an active Membership Portal plan. Opt-in subscriber lists only, sending to non-consenting members or voter files violates our acceptable use policy.</p>
+      <p style="font-size:12px; color:var(--svc-text-muted); text-align:center; margin-top:16px;">Newsletter add-ons require an active Membership Portal plan. Opt-in subscriber lists only, sending to non-consenting members or voter files violates our acceptable use policy.</p>
     </div>
   </div>
 </section>
