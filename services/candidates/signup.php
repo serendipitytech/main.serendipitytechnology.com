@@ -231,7 +231,7 @@ include __DIR__ . '/../../partials/site-header.php';
 <!-- Hero banner -->
 <div class="signup-hero">
   <div class="svc-container">
-    <p class="svc-eyebrow" style="color:#F7B06A; text-align:center;">Candidate Package, $49 Setup + $20/month</p>
+    <p class="svc-eyebrow" style="color:#F7B06A; text-align:center;">Campaign Site, $20/month + $49 setup</p>
     <h2 style="font-family:'Gill Sans','Gill Sans MT',sans-serif; font-size:32px; font-weight:700; color:#fff; margin:0 0 8px; text-align:center;">
       Tell us about your campaign
     </h2>
@@ -379,19 +379,19 @@ include __DIR__ . '/../../partials/site-header.php';
             </label>
             <label class="signup-check">
               <input type="checkbox" name="confirm_tos" value="1" required>
-              <span>I agree to the <a href="/terms" target="_blank">Terms of Service</a> and <a href="/privacy" target="_blank">Privacy Policy</a>.</span>
+              <span>I agree to the <a href="/terms" target="_blank">Terms of Service</a> and <a href="/privacy-policy" target="_blank">Privacy Policy</a>.</span>
             </label>
           </div>
 
           <button type="submit" class="signup-submit">
-            Continue to Payment, $49 setup
+            Submit Signup
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
             </svg>
           </button>
           <p class="signup-notice">
-            You won't be charged yet. We'll review your submission and confirm domain availability first.
+            No payment is taken on this page. We'll review your submission, confirm your domain, and then arrange the $49 setup payment with you. For campaigns ending within 12 months.
           </p>
         </div>
 
@@ -401,7 +401,7 @@ include __DIR__ . '/../../partials/site-header.php';
     <p style="text-align:center; margin-top:16px; font-size:13px; color:var(--svc-text-muted);">
       Questions? <a href="mailto:info@serendipitytech.net" style="color:#1A7FAA;">info@serendipitytech.net</a>
       &nbsp;&middot;&nbsp;
-      <a href="/services/candidates" style="color:var(--svc-text-muted);">Back to Candidate Package</a>
+      <a href="/services/candidates" style="color:var(--svc-text-muted);">Back to Campaign Site</a>
     </p>
   </div>
 </section>

@@ -11,7 +11,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Productized Software Services in Florida | Serendipity Technology</title>
-  <meta name="description" content="Ready-to-launch productized services from Serendipity Technology. Business websites, candidate sites, event check-in, and membership portals, deployed in days.">
+  <meta name="description" content="Ready-to-launch productized services from Serendipity Technology. Business websites, campaign sites, event check-in, and membership portals, deployed in days.">
   <link rel="icon" href="/img/logos/serendipity_icon_150.png">
 
   <!-- Open Graph -->
@@ -27,8 +27,8 @@
   {"@context":"https://schema.org","@graph":[
    {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://serendipitytechnology.com/"},{"@type":"ListItem","position":2,"name":"Services"}]},
    {"@type":"ItemList","name":"Serendipity Technology services","itemListElement":[
-    {"@type":"ListItem","position":1,"name":"Business Websites","url":"https://serendipitytechnology.com/services/business-sites"},
-    {"@type":"ListItem","position":2,"name":"Candidate Sites","url":"https://serendipitytechnology.com/services/candidates"},
+    {"@type":"ListItem","position":1,"name":"Websites","url":"https://serendipitytechnology.com/services/business-sites"},
+    {"@type":"ListItem","position":2,"name":"Campaign Sites","url":"https://serendipitytechnology.com/services/candidates"},
     {"@type":"ListItem","position":3,"name":"Event Check-In","url":"https://serendipitytechnology.com/services/event-checkin"},
     {"@type":"ListItem","position":4,"name":"Membership Portal","url":"https://serendipitytechnology.com/services/membership"},
     {"@type":"ListItem","position":5,"name":"Upfront","url":"https://serendipitytechnology.com/services/upfront"},
@@ -110,15 +110,15 @@ include __DIR__ . '/partials/service-hero.php';
     $services_grid_items = [
       [
         'icon'    => '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>',
-        'name'    => 'Business Sites',
-        'tagline' => 'Professionally managed websites with AI-powered content updates and business email. Submit a change and it goes live overnight.',
-        'price'   => 'From $10/mo + $49 setup',
+        'name'    => 'Websites',
+        'tagline' => 'Websites we build, host and keep secure. Send a change request and we make it.',
+        'price'   => 'From $20/mo + $99 setup',
         'href'    => '/services/business-sites',
       ],
       [
         'icon'    => '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>',
-        'name'    => 'Candidate Sites',
-        'tagline' => 'Single-page campaign websites with custom domain, branded email, and unlimited content updates throughout your campaign season.',
+        'name'    => 'Campaign Sites',
+        'tagline' => 'Single-page campaign websites with custom domain, branded email, and campaign content updates through your campaign season.',
         'price'   => '$20/mo + $49 setup',
         'href'    => '/services/candidates',
       ],

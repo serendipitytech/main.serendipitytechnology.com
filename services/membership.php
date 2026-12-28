@@ -241,19 +241,19 @@ include __DIR__ . '/partials/service-pricing.php';
       <p class="newsletter-addons-sub">Opt-in subscriber lists only, for member newsletters and announcements, not voter file blasts.</p>
       <div class="newsletter-grid">
         <div class="newsletter-card">
-          <p class="newsletter-card-name">Lite</p>
-          <p class="newsletter-card-price">$10<span>/mo</span></p>
+          <p class="newsletter-card-name">Starter</p>
+          <p class="newsletter-card-price">$15<span>/mo</span></p>
           <p class="newsletter-card-volume">5,000 sends/month</p>
         </div>
         <div class="newsletter-card" style="border-color:var(--svc-primary);">
           <p class="newsletter-card-name">Standard</p>
-          <p class="newsletter-card-price">$25<span>/mo</span></p>
-          <p class="newsletter-card-volume">25,000 sends/month</p>
+          <p class="newsletter-card-price">$29<span>/mo</span></p>
+          <p class="newsletter-card-volume">15,000 sends/month</p>
         </div>
         <div class="newsletter-card">
           <p class="newsletter-card-name">Plus</p>
-          <p class="newsletter-card-price">$59<span>/mo</span></p>
-          <p class="newsletter-card-volume">100,000 sends/month</p>
+          <p class="newsletter-card-price">$49<span>/mo</span></p>
+          <p class="newsletter-card-volume">30,000 sends/month</p>
         </div>
       </div>
       <p style="font-size:12px; color:var(--svc-text-subtle); text-align:center; margin-top:16px;">Newsletter add-ons require an active Membership Portal plan. Opt-in subscriber lists only, sending to non-consenting members or voter files violates our acceptable use policy.</p>
@@ -291,7 +291,7 @@ $faq_items = [
   ],
   [
     'q' => 'Does this replace WildApricot or other membership platforms?',
-    'a' => 'For many organizations, yes. If you are on WildApricot\'s $55–$90/month plans and paying per-member overages, this is likely cheaper with comparable core features. We do not have an events marketplace or public-facing website builder, but if you have a separate site (or one of our Business Site packages), this handles the member management side cleanly. Running a nonprofit and weighing the wider technology picture? See <a href="/insights/fractional-cto-for-nonprofits">what a fractional CTO does for a nonprofit</a>.',
+    'a' => 'For many organizations, yes. If you are on WildApricot\'s $55–$90/month plans and paying per-member overages, this is likely cheaper with comparable core features. We do not have an events marketplace or public-facing website builder, but if you have a separate site (or one of our website packages), this handles the member management side cleanly. Running a nonprofit and weighing the wider technology picture? See <a href="/insights/fractional-cto-for-nonprofits">what a fractional CTO does for a nonprofit</a>.',
   ],
   [
     'q' => 'Can we use our own branding in the member portal?',

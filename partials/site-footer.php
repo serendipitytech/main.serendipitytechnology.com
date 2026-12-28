@@ -141,8 +141,8 @@ $footer_simple = $footer_simple ?? false;
     <div class="site-footer-col">
       <h4>Services</h4>
       <ul>
-        <li><a href="/services/candidates">Candidate Sites</a></li>
-        <li><a href="/services/business-sites">Business Websites</a></li>
+        <li><a href="/services/candidates">Campaign Sites</a></li>
+        <li><a href="/services/business-sites">Websites</a></li>
         <li><a href="/services/event-checkin">Event Check-In</a></li>
         <li><a href="/services/membership">Membership Portal</a></li>
         <li><a href="/services/upfront">Upfront (Quotes &amp; Payments)</a></li>

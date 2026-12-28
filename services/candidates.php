@@ -1,9 +1,9 @@
 <?php
 /**
- * /services/candidates — Political Candidate Site Package
+ * /services/candidates: Campaign Site package
  *
  * Single-page campaign websites for local and down-ballot candidates.
- * Includes hosting, custom domain, branded email, unlimited content updates.
+ * Includes hosting, custom domain, one mailbox, campaign content updates.
  */
 ?>
 <!DOCTYPE html>
@@ -12,12 +12,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Campaign Websites for Local Candidates | Serendipity Technology</title>
-  <meta name="description" content="Single-page campaign website with custom domain, branded email, and unlimited updates. Built for local and down-ballot candidates. $49 setup + $20/month.">
+  <meta name="description" content="Single-page campaign website with custom domain, branded email, and campaign content updates. $20/month plus $49 setup, for campaigns ending within 12 months.">
   <link rel="icon" href="/img/logos/serendipity_icon_150.png">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Candidate Site Package | $20/month">
-  <meta property="og:description" content="Professional campaign website with custom domain, branded email, and unlimited updates. Designed for candidates who deserve better tools.">
+  <meta property="og:title" content="Campaign Site | $20/month">
+  <meta property="og:description" content="Professional campaign website with custom domain, branded email, and campaign content updates. Designed for candidates who deserve better tools.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://serendipitytechnology.com/services/candidates">
   <meta property="og:image" content="https://serendipitytechnology.com/img/logos/serendipity_icon_500.png">
@@ -31,7 +31,7 @@
     "@type": "Service",
     "serviceType": "Political campaign website design",
     "name": "Campaign Websites for Candidates",
-    "description": "Single-page campaign website with a custom domain, branded email, and unlimited content updates throughout the season. Built for local and down-ballot candidates.",
+    "description": "Single-page campaign website with a custom domain, branded email, and campaign content updates throughout the season. Built for local and down-ballot candidates.",
     "provider": {
       "@type": "Organization",
       "name": "Serendipity Technology",
@@ -44,9 +44,9 @@
     ],
     "offers": {
       "@type": "Offer",
-      "price": "49",
+      "price": "20",
       "priceCurrency": "USD",
-      "description": "Campaign website setup, then unlimited updates through the season",
+      "description": "Campaign Site, $20/month plus $49 setup",
       "url": "https://serendipitytechnology.com/services/candidates"
     }
   }
@@ -66,10 +66,10 @@ include __DIR__ . '/../partials/site-header.php';
 <?php
 /* ============ HERO ============ */
 $hero_bg_image = 'https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=2000&q=70';
-$hero_eyebrow = 'Candidate Package';
+$hero_eyebrow = 'Campaign Site';
 $hero_title = 'Campaign websites for local candidates, ready in days';
-$hero_lede = 'Single-page campaign site with your custom domain, branded email, and unlimited content updates throughout the season. Built for local and down-ballot candidates who deserve better tools.';
-$hero_accent_text = 'Get Started, $49';
+$hero_lede = 'Single-page campaign site with your custom domain, branded email, and campaign content updates throughout the season. Built for local and down-ballot candidates who deserve better tools.';
+$hero_accent_text = 'Get Started';
 $hero_accent_href = '/services/candidates/signup';
 $hero_cta_text = 'See Pricing';
 $hero_cta_href = '#pricing';
@@ -95,8 +95,8 @@ $features_items = [
   ],
   [
     'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
-    'title' => 'Unlimited Content Updates',
-    'desc' => 'Add a press release, update your events, change your platform statement, submit a request, and we make the change. No per-update charges through your campaign cycle.',
+    'title' => 'Campaign Content Updates',
+    'desc' => 'Add a press release, update your events, change your platform statement, submit a request, and we make the change. No per-update charges for campaign content.',
   ],
   [
     'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>',
@@ -121,12 +121,12 @@ $features_items = [
   [
     'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>',
     'title' => '2-Day Update Turnaround',
-    'desc' => 'Submit a content change request and have it live within 2 business days. Most updates land same-day during the final stretch.',
+    'desc' => 'Send a content change request and we have it live within 2 business days.',
   ],
   [
     'icon' => '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
     'title' => 'Hosting, SSL, Security',
-    'desc' => 'Fully managed hosting, automatic SSL renewal, daily backups, and security monitoring. Nothing for you to maintain.',
+    'desc' => 'Fully managed hosting, automatic SSL renewal, and backups. Nothing for you to maintain.',
   ],
 ];
 include __DIR__ . '/partials/service-features.php';
@@ -138,34 +138,34 @@ $pricing_title = 'Simple, predictable pricing';
 $pricing_subtitle = 'No multi-year contracts. No qualifying-stage rate hikes. Cancel anytime, like when we help you win your primary so you can turn your focus to serving your constituents.';
 $pricing_tiers = [
   [
-    'name' => 'Candidate',
+    'name' => 'Campaign Site',
     'tagline' => 'For local and down-ballot races',
     'price' => 20,
     'period' => '/month',
-    'setup' => '$49 one-time setup',
+    'setup' => '$49 one-time setup. Or $220 a year.',
     'features' => [
       '<strong>Custom domain</strong> registered and managed',
       '<strong>1 branded email mailbox</strong> at your domain',
-      '<strong>Unlimited content updates</strong> (2-day turnaround)',
+      '<strong>Campaign content updates</strong> (2 business days)',
       'Single-page campaign site',
       'Donate button (your ActBlue/Anedot link)',
       'Volunteer signup form',
       'Endorsements section',
       'Mobile-optimized design',
-      'Hosting, SSL, daily backups',
+      'Hosting, SSL, backups',
       'Month-to-month, cancel anytime',
     ],
     'featured' => true,
     'badge' => 'All-In-One',
-    'cta_text' => 'Get Started, $49',
+    'cta_text' => 'Get Started',
     'cta_href' => '/services/candidates/signup',
   ],
   [
     'name' => 'Newsletter Add-On',
     'tagline' => 'Optional, add when you need it',
-    'price' => 10,
+    'price' => 15,
     'period' => '/month',
-    'setup' => 'Add to any active candidate plan',
+    'setup' => 'Add to any active Campaign Site',
     'features' => [
       '5,000 email sends per month',
       'Drag-and-drop email builder',
@@ -173,14 +173,14 @@ $pricing_tiers = [
       '<strong>Opt-in lists only</strong> (no voter file blasts)',
       'Open and click tracking',
       'Send from your branded address',
-      'Higher tiers available ($25/mo for 25K, $59/mo for 100K)',
+      'Larger tiers: $29/mo for 15,000, $49/mo for 30,000',
     ],
     'featured' => false,
     'cta_text' => 'Newsletter FAQ',
     'cta_href' => '#faq',
   ],
 ];
-$pricing_footnote = '<strong>Designed for active campaigns.</strong> The Candidate Package is intended for political campaigns ending within 12 months of signup. For ongoing political organizations, PACs, or campaigns more than a year out, see our <a href="/services/business-sites">Business Site packages</a> or <a href="javascript:openContactModal()">contact us</a> for custom options.';
+$pricing_footnote = '<strong>For active campaigns.</strong> The Campaign Site is for campaigns ending within 12 months of signup. New sections or redesigns are quoted. Yearly price is 11 months for 12 and does not include the setup fee. For ongoing political organizations, PACs, or campaigns more than a year out, see our <a href="/services/business-sites">website packages</a> or <a href="javascript:openContactModal()">contact us</a>.';
 include __DIR__ . '/partials/service-pricing.php';
 ?>
 
@@ -198,7 +198,7 @@ $faq_items = [
   ],
   [
     'q' => 'Can I keep the site running after the election?',
-    'a' => "Yes, many candidates pivot the site into an 'elected official' page or community presence. Reach out and we will discuss converting your account to one of our Business Site packages.",
+    'a' => "Yes, many candidates pivot the site into an 'elected official' page or community presence. Reach out and we will discuss moving your account to one of our website packages.",
   ],
   [
     'q' => 'Do I own my domain?',
@@ -210,7 +210,7 @@ $faq_items = [
   ],
   [
     'q' => 'What kind of updates can I request?',
-    'a' => "Any content change, adding a new endorsement, updating your events list, swapping out photos, changing your platform language, posting a press statement. We don't restrict by type or count. If a request requires significant new design work (a totally new section, complex graphics, etc.) we may quote it separately, but routine campaign updates are unlimited.",
+    'a' => "Any content change, adding a new endorsement, updating your events list, swapping out photos, changing your platform language, posting a press statement. Routine campaign content updates are included. New sections, redesigns, and significant new design work are quoted.",
   ],
   [
     'q' => 'Why no email blasts to voter files?',
@@ -223,7 +223,7 @@ $faq_items = [
   ],
   [
     'q' => 'What if I need a multi-page site or more advanced features?',
-    'a' => 'The Candidate Package is intentionally a single page. For multi-page campaigns, complex donation flows, custom integrations, or larger design needs, contact us about a custom build or look at our <a href="/services/business-sites">Business Site packages</a>. Running a bigger operation, like a county party or a multi-race slate? See <a href="/insights/fractional-cto-for-political-campaigns">what a fractional CTO does for campaigns</a>.',
+    'a' => 'The Campaign Site is intentionally a single page. For multi-page campaigns, complex donation flows, custom integrations, or larger design needs, contact us about a custom build or look at our <a href="/services/business-sites">website packages</a>. Running a bigger operation, like a county party or a multi-race slate? See <a href="/insights/fractional-cto-for-political-campaigns">what a fractional CTO does for campaigns</a>.',
   ],
 ];
 include __DIR__ . '/partials/service-faq.php';
@@ -233,7 +233,7 @@ include __DIR__ . '/partials/service-faq.php';
 /* ============ CLOSING CTA ============ */
 $cta_title = 'Run your campaign, not your website';
 $cta_subtitle = 'Tell us about your race and we will have your site live in days.';
-$cta_text = 'Get Started, $49';
+$cta_text = 'Get Started';
 $cta_href = '/services/candidates/signup';
 $cta_secondary_text = 'Have Questions? Contact Us';
 $cta_secondary_href = 'javascript:openContactModal()';

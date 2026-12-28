@@ -962,7 +962,7 @@ include __DIR__ . '/partials/site-header.php';
                 <input type="checkbox" id="mailingList">
                 <div class="cb-content">
                     <h4>Add Email Newsletter</h4>
-                    <p>Collect subscribers and send email campaigns. We handle the setup and deliverability. Included in Growth and Campaign plans.</p>
+                    <p>Collect subscribers and send email campaigns. We handle the setup and deliverability. Optional add-on from $15/mo, billed separately.</p>
                 </div>
             </div>
         </div>
@@ -977,55 +977,51 @@ include __DIR__ . '/partials/site-header.php';
     <div class="step-panel" id="step3">
         <div class="panel-header">
             <h2>Choose Your Plan</h2>
-            <p>All plans include SSL, hosting, and a custom contact form. Cancel anytime.</p>
+            <p>All plans include hosting, SSL and backups. Month to month, or yearly with one month free.</p>
         </div>
 
         <div class="plan-grid">
-            <div class="plan-card" onclick="selectPlan('starter')">
-                <div class="plan-name">Starter</div>
+            <div class="plan-card" data-plan="website" onclick="selectPlan('website')">
+                <div class="plan-name">Website</div>
                 <div class="plan-price">
-                    <div class="setup">$299</div>
-                    <div class="setup-label">one-time setup</div>
-                    <div class="monthly">then $29/mo</div>
+                    <div class="setup">$20/mo</div>
+                    <div class="setup-label">plus $99 one-time setup</div>
+                    <div class="monthly">or $220 a year</div>
                 </div>
                 <ul class="plan-features">
-                    <li>Custom website</li>
-                    <li>Contact form</li>
-                    <li>SSL certificate</li>
-                    <li>Mobile-responsive</li>
-                    <li>Managed hosting</li>
+                    <li>1 page</li>
+                    <li>Hosting, SSL, backups</li>
+                    <li>Changes $19 each</li>
                 </ul>
             </div>
 
-            <div class="plan-card popular" onclick="selectPlan('growth')">
-                <div class="plan-name">Growth</div>
+            <div class="plan-card" data-plan="website_plus" onclick="selectPlan('website_plus')">
+                <div class="plan-name">Website Plus</div>
                 <div class="plan-price">
-                    <div class="setup">$499</div>
-                    <div class="setup-label">one-time setup</div>
-                    <div class="monthly">then $49/mo</div>
+                    <div class="setup">$49/mo</div>
+                    <div class="setup-label">plus $199 one-time setup</div>
+                    <div class="monthly">or $539 a year</div>
                 </div>
                 <ul class="plan-features">
-                    <li>Everything in Starter</li>
-                    <li>Email newsletter</li>
-                    <li>Site analytics</li>
-                    <li>Priority support</li>
-                    <li>Monthly reporting</li>
+                    <li>Up to 5 pages</li>
+                    <li>Hosting, SSL, backups</li>
+                    <li>2 changes a month, then $10 each</li>
+                    <li>2 email mailboxes</li>
                 </ul>
             </div>
 
-            <div class="plan-card" onclick="selectPlan('campaign')">
-                <div class="plan-name">Campaign</div>
+            <div class="plan-card" data-plan="campaign_site" onclick="selectPlan('campaign_site')">
+                <div class="plan-name">Campaign Site</div>
                 <div class="plan-price">
-                    <div class="setup">$699</div>
-                    <div class="setup-label">one-time setup</div>
-                    <div class="monthly">then $79/mo</div>
+                    <div class="setup">$20/mo</div>
+                    <div class="setup-label">plus $49 one-time setup</div>
+                    <div class="monthly">or $220 a year</div>
                 </div>
                 <ul class="plan-features">
-                    <li>Everything in Growth</li>
-                    <li>Donation integration</li>
-                    <li>Event pages</li>
-                    <li>Volunteer signup</li>
-                    <li>Social media integration</li>
+                    <li>1 page</li>
+                    <li>Domain and 1 mailbox</li>
+                    <li>Campaign content updates, 2 business days</li>
+                    <li>For campaigns ending within 12 months</li>
                 </ul>
             </div>
         </div>
@@ -1064,7 +1060,7 @@ include __DIR__ . '/partials/site-header.php';
                 <span id="summaryTotal">-</span>
             </div>
             <p style="font-size:13px; color:var(--gray); margin-top:8px;">
-                Monthly hosting billed separately via invoice after site goes live.
+                Nothing is charged today. We arrange the setup fee and hosting billing with you. Need more than these plans cover? We will quote it.
             </p>
 
             <div class="checkbox-group" onclick="toggleCheckbox('termsAgree')" style="margin-top:20px; margin-bottom:0;">
@@ -1080,7 +1076,7 @@ include __DIR__ . '/partials/site-header.php';
 
         <div class="btn-row">
             <button class="btn btn-secondary" onclick="prevStep()">← Back</button>
-            <button class="btn btn-primary" onclick="submitOrder()" id="submitBtn" disabled>Proceed to Payment →</button>
+            <button class="btn btn-primary" onclick="submitOrder()" id="submitBtn" disabled>Submit Order →</button>
         </div>
     </div>
 
@@ -1199,9 +1195,9 @@ const TEMPLATES = [
 ];
 
 const PLANS = {
-    starter:  { name: 'Starter',  setup: 299, monthly: 29 },
-    growth:   { name: 'Growth',   setup: 499, monthly: 49 },
-    campaign: { name: 'Campaign', setup: 699, monthly: 79 }
+    website:       { name: 'Website',       setup: 99,  monthly: 20 },
+    website_plus:  { name: 'Website Plus',  setup: 199, monthly: 49 },
+    campaign_site: { name: 'Campaign Site', setup: 49,  monthly: 20 }
 };
 
 // ===================== State =====================
@@ -1322,9 +1318,8 @@ document.querySelectorAll('.filter-btn').forEach(btn => {
 // ===================== Plans =====================
 function selectPlan(planId) {
     formState.plan = planId;
-    document.querySelectorAll('.plan-card').forEach((c, i) => {
-        const ids = ['starter', 'growth', 'campaign'];
-        c.classList.toggle('selected', ids[i] === planId);
+    document.querySelectorAll('.plan-card').forEach(c => {
+        c.classList.toggle('selected', c.dataset.plan === planId);
     });
     updateSummary();
     document.getElementById('summaryCard').style.display = 'block';

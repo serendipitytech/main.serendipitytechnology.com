@@ -125,7 +125,7 @@ include __DIR__ . '/../../partials/site-header.php';
 
       <h1>Submission received</h1>
       <p class="lede">
-        Thanks for signing up for the Serendipity Technology Candidate Package. We'll review your information and email you within 1 business day.
+        Thanks for signing up for the Serendipity Technology Campaign Site. We'll review your information and email you within 1 business day.
       </p>
 
       <div class="next-steps">
@@ -133,14 +133,14 @@ include __DIR__ . '/../../partials/site-header.php';
         <ol>
           <li>We review your submission and check your domain options.</li>
           <li>We email you to confirm availability and answer any questions.</li>
-          <li>You complete the $49 setup payment.</li>
+          <li>We arrange the $49 setup payment with you.</li>
           <li>We build and launch your campaign site within 5 business days.</li>
         </ol>
       </div>
 
       <div class="svc-hero-actions">
         <a href="/services/candidates" class="svc-btn svc-btn-secondary">
-          Back to Candidate Package
+          Back to Campaign Site
         </a>
         <a href="/" class="svc-btn svc-btn-primary">
           Serendipity Technology Home
